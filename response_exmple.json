@@ -1,0 +1,897 @@
+{
+	"current_courses": [
+		{
+			"course_name": "Software Testing",
+			"course_code": "CSE270",
+			"status_name": "Active",
+			"enrollment_status_name": "Active",
+			"term_code": "25T3",
+			"class_section_id": 11462,
+			"course_id": 4987,
+			"canvas_sis_id": "4987.11462",
+			"start_date": "05/06/2025"
+		},
+		{
+			"course_name": "The Divine Gift of Forgiveness A",
+			"course_code": "REL290A",
+			"status_name": "Active",
+			"enrollment_status_name": "Active",
+			"term_code": "25T3",
+			"class_section_id": 13208,
+			"course_id": 13760,
+			"canvas_sis_id": "13760.13208",
+			"start_date": "05/06/2025"
+		},
+		{
+			"course_name": "Writing in Professional Contexts",
+			"course_code": "WRIT101",
+			"status_name": "Active",
+			"enrollment_status_name": "Active",
+			"term_code": "25T3",
+			"class_section_id": 13397,
+			"course_id": 14256,
+			"canvas_sis_id": "14256.13397",
+			"start_date": "05/06/2025"
+		}
+	],
+	"guids": [
+		{
+			"canvas_course_id": "7b3477f9-da13-f011-998a-000d3a5a5b92",
+			"canvas_sis_id": "4987.11462",
+			"current_week": ""
+		},
+		{
+			"canvas_course_id": "cc611f1d-e313-f011-998a-0022480a8a37",
+			"canvas_sis_id": "13760.13208",
+			"current_week": ""
+		},
+		{
+			"canvas_course_id": "ec483a58-e413-f011-998a-0022480a8a37",
+			"canvas_sis_id": "14256.13397",
+			"current_week": ""
+		}
+	],
+	"week_assignments": [
+		{
+			"title": "W06 Evaluation",
+			"canvas_course_id": "7b3477f9-da13-f011-998a-000d3a5a5b92",
+			"points_possible_decimal": 1.0,
+			"description": "<p><span>Click the button below to launch the survey in a new tab. If you encounter an error while loading the survey, try opening this assignment in an incognito window, clearing your browser history and cookies, or doing this assignment in a different browser.</span><br><span>If you are trying to access this assignment through the Canvas mobile app, you will need to switch to using a mobile or desktop browser to take the survey.</span></p>",
+			"due_week": "7",
+			"workflow_state": "published",
+			"canvas_assignment_id": "63b5878e-d329-f011-8c4d-000d3a3005db",
+			"submission_type": "External Tool"
+		},
+		{
+			"title": "W05 Activity: Conducting a Load Test",
+			"canvas_course_id": "7b3477f9-da13-f011-998a-000d3a5a5b92",
+			"points_possible_decimal": 50.0,
+			"description": "<div class=\"byui oct\">\n<p><strong>Complete </strong>the <a class=\"inline_disabled\" title=\"Link\" href=\"https://byui-cse.github.io/cse270-ww-course/week05/activity_load_test.html\" target=\"_blank\">W05 Activity: Conducting a Load Test.</a></p>\n</div>",
+			"due_week": "5",
+			"workflow_state": "published",
+			"canvas_assignment_id": "249d89d4-cc1e-f011-9989-000d3a3005db",
+			"submission_type": "Online Upload"
+		},
+		{
+			"title": "W06 Study & Quiz",
+			"canvas_course_id": "ec483a58-e413-f011-998a-0022480a8a37",
+			"points_possible_decimal": 20.0,
+			"description": "<div class=\"byui writ101\">\n<ul>\n<li><strong>Task:</strong><span>&nbsp;</span>Study the chapter and complete the writing journal and this quiz</li>\n<li><strong>Purpose:</strong><span>&nbsp;</span>Assess your knowledge of the chapter</li>\n</ul>\n<h2>Conditions</h2>\n<ol>\n<li>Read the<span> <a class=\"inline_disabled\" href=\"https://books.byui.edu/writing_in_professional_contexts/w06\" target=\"_blank\">Week 6 Chapter</a></span>.</li>\n<li>Complete the <a class=\"inline_disabled\" title=\"Link\" href=\"https://books.byui.edu/writing_in_professional_contexts/w06_reading_journal\" target=\"_blank\">W06 Reading Journal.</a></li>\n<li>Take the quiz.</li>\n</ol>\n<ol>\n<li style=\"list-style-type: none;\">\n<ul>\n<li><span>You have only two attempts.</span></li>\n<li><span>You may use your textbook.</span></li>\n</ul>\n</li>\n</ol>\n</div>",
+			"due_week": "6",
+			"workflow_state": "published",
+			"canvas_assignment_id": "20885655-991f-f011-9989-000d3a3005db",
+			"submission_type": "Online Quiz"
+		},
+		{
+			"title": "W04 Final Submission: Success Interview",
+			"canvas_course_id": "ec483a58-e413-f011-998a-0022480a8a37",
+			"points_possible_decimal": 12.0,
+			"description": "<div class=\"byui writ101\">\n<ul>\n<li><span><strong>Task:</strong>&nbsp;Submit a revised version of your draft for this week</span></li>\n<li><span><strong>Purpose:</strong>&nbsp;Gain a better understanding of the writing process</span></li>\n</ul>\n<h2><span>Instructions</span></h2>\n<p><span>Submit your final submission based on the</span><span>&nbsp;<a class=\"inline_disabled external\" title=\"Link\" href=\"https://books.byui.edu/writing_in_professional_contexts/w04_peer_review\" target=\"_blank\">W04 Draft: Success Interview</a>&nbsp;</span><span><span class=\"external_link_icon\" role=\"presentation\"><span class=\"screenreader-only\">Links to an external sit</span></span>instructions from your textbook.</span></p>\n<hr>\n<p>This assignment is evaluated using a rubric, take a look at the <a class=\"inline_disabled\" href=\"https://docs.google.com/document/d/e/2PACX-1vRhaaEFgxsEsER149MRbUOa7diQxTDp2D8Di8LHPvZJ3nD9SphW0wK4qHH8ttDKi2Xntj6rhkHp5Dwj/pub\" target=\"_blank\">Rubric Basics</a><span> for more information. Please refer to the rubric before submitting your work.</span></p>\n</div>",
+			"due_week": "4",
+			"workflow_state": "published",
+			"canvas_assignment_id": "db885655-991f-f011-9989-000d3a3005db",
+			"submission_type": "Online Upload"
+		},
+		{
+			"title": "W02 Reflect",
+			"canvas_course_id": "cc611f1d-e313-f011-998a-0022480a8a37",
+			"points_possible_decimal": 1.0,
+			"description": "<div class=\"sem2024\">\n<p><img src=\"https://assets.churchofjesuschrist.org/b7/65/b765f24b0afd97e473ed31caa37d046489be3067/argentina_young_adult_woman_ipad.jpeg\" alt=\"Decorative Image\" width=\"640\" height=\"427\"></p>\n<p><em>“Learning to ponder requires practice and through practice, you can come to learn of the power that comes from pondering. . . . the power that comes from pondering is the power to receive revelation” (Elder Scott D. Whiting, \"<a class=\"inline_disabled\" href=\"https://www.ensign.edu/devotionals/elder-scott-d-whiting#ensign\" target=\"_blank\">The Power of Pondering</a>,\" Ensign College Devotional, Nov. 2017).&nbsp;</em></p>\n<p style=\"text-align: center;\"><img src=\"https://assets.ldscdn.org/4c/a2/4ca2aa941d855876f827785526a754cda70617d2/symbols_graphic_thinking.png\" alt=\"Decorative Image\" width=\"100\" height=\"100\"></p>\n<h2 style=\"text-align: center;\">Reflect</h2>\n<p>Using your notes from this week, <strong>choose one</strong> of the following prompts and write down your thoughts:</p>\n<ul>\n<li>Share one of the experiences on repenting from chapter 2 that was meaningful to you. Explain what you learned about Jesus Christ by reading that experience.&nbsp;</li>\n<li>Record what you learned from chapter 3 on why you feel repentance has gone “out of style.” Share any quotes that stood out to you.&nbsp;</li>\n<li>Share what you learned about the essential nature of repentance.&nbsp;</li>\n</ul>\n<p class=\"action\">Choose a submission type and select <strong>Submit Assignment</strong>.</p>\n</div>",
+			"due_week": "2",
+			"workflow_state": "published",
+			"canvas_assignment_id": "f6d51c53-881c-f011-998a-000d3a3005db",
+			"submission_type": "Media Recording; Online Text Entry; Online Upload; Online URL"
+		},
+		{
+			"title": "W03 Reflect",
+			"canvas_course_id": "cc611f1d-e313-f011-998a-0022480a8a37",
+			"points_possible_decimal": 1.0,
+			"description": "<div class=\"sem2024\">\n<p><img src=\"https://assets.churchofjesuschrist.org/39/6f/396f1d5d8b6611ec9b81eeeeac1e59a8f79dea9d/young_adult_smart_phone.jpeg\" alt=\"Decorative Image\" width=\"640\" height=\"413\"></p>\n<p><em>“Ponder: To meditate and think deeply, often upon the scriptures or other things of God. When combined with prayer, pondering the things of God may bring revelation and understanding” (Guide to the Scriptures, \"<a class=\"inline_disabled\" href=\"https://www.churchofjesuschrist.org/study/scriptures/gs/ponder?lang=eng&amp;id=p1#p1\" target=\"_blank\">Ponder</a>\").&nbsp;</em></p>\n<p style=\"text-align: center;\"><img src=\"https://assets.ldscdn.org/4c/a2/4ca2aa941d855876f827785526a754cda70617d2/symbols_graphic_thinking.png\" alt=\"Decorative Image\" width=\"100\" height=\"100\"></p>\n<h2 style=\"text-align: center;\">Reflect</h2>\n<p>Using your notes from this week, <strong>choose one</strong> of the following prompts and write down your thoughts:</p>\n<ul>\n<li>\n<span class=\"TextRun Highlight SCXW122211211 BCX0\" lang=\"EN-US\" data-contrast=\"auto\"><span class=\"NormalTextRun SCXW122211211 BCX0\">Explain how repentance can help you stay converted to the Lord.</span></span><span class=\"EOP SCXW122211211 BCX0\" data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span>\n</li>\n<li>\n<span class=\"TextRun Highlight SCXW201226220 BCX0\" lang=\"EN-US\" data-contrast=\"auto\"><span class=\"NormalTextRun SCXW201226220 BCX0\">Share what the phrase \"awake unto God\" means to you. Include quotes from the chapter that helped you understand the phrase.</span></span><span class=\"EOP SCXW201226220 BCX0\" data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span>\n</li>\n<li>\n<span class=\"TextRun Highlight SCXW211624353 BCX0\" lang=\"EN-US\" data-contrast=\"auto\"><span class=\"NormalTextRun SCXW211624353 BCX0\">Record what you learned about repentance and keeping an eternal perspective </span><span class=\"NormalTextRun SCXW211624353 BCX0\">seeing</span><span class=\"NormalTextRun SCXW211624353 BCX0\"> yourself as God does.</span></span><span class=\"EOP SCXW211624353 BCX0\" data-ccp-props=\"{&quot;201341983&quot;:0,&quot;335559739&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span>\n</li>\n</ul>\n<p class=\"action\">Choose a submission type and select <strong>Submit Assignment</strong>.</p>\n</div>",
+			"due_week": "3",
+			"workflow_state": "published",
+			"canvas_assignment_id": "84264a55-881c-f011-9989-000d3a31727d",
+			"submission_type": "Media Recording; Online Text Entry; Online Upload; Online URL"
+		},
+		{
+			"title": "W04 Study",
+			"canvas_course_id": "cc611f1d-e313-f011-998a-0022480a8a37",
+			"points_possible_decimal": 1.0,
+			"description": "<div class=\"sem2024\">\n<p><img src=\"https://assets.churchofjesuschrist.org/20/2b/202b2ea371478ffdb4c13d07727d021313a3eda6/emotions_feelings_women_young_adult.jpeg\" alt=\"Decorative Image\" width=\"640\" height=\"337\"></p>\n<p><img src=\"https://assets.ldscdn.org/db/c0/dbc0a6a182c2963ea3979dcbc45a771be86ccef5/navigation_buttons.png\" alt=\"Decorative Image\" width=\"25\" height=\"25\">&nbsp;<em>Prepare to learn by listening to a <a class=\"inline_disabled\" href=\"https://www.churchofjesuschrist.org/study/manual/hymns\" target=\"_blank\">hymn or song</a>. <img src=\"https://assets.ldscdn.org/9f/76/9f76fb4ae89e96c016abab108e22e9fed5e0a4a3/navigation_buttons.png\" alt=\"Decorative Image\" width=\"25\" height=\"25\"> Create a note in the <a class=\"inline_disabled\" href=\"https://www.churchofjesuschrist.org/notes\" target=\"_blank\">Notes section of Gospel Library</a> to record your thoughts and impressions. Begin with prayer.</em></p>\n<p>We live in a fallen world. When Adam and Eve partook of the fruit in the Garden of Eden—a necessary step for God's plan—it made everything on earth mortal, with pain, suffering, work, and death becoming part of life. As you read chapter 6, you will learn the significance of a \"fallen world\" in God's plan. In the following chapter, you will read about the impact of sin on our conscience.</p>\n<p><img style=\"display: block; margin-left: auto; margin-right: auto;\" src=\"https://assets.churchofjesuschrist.org/77/18/77181a6cf64b11eba709eeeeac1e4cdec648d1e6/icon_reading_scriptures.png\" alt=\"Decorative Image\" width=\"100\" height=\"102\"></p>\n<h2 style=\"text-align: center;\">Study</h2>\n<h3>Chapter 6: Far From our Heavenly Home</h3>\n<p><strong>Focus Question: How is the Savior currently helping you to overcome your fallen nature?<br></strong></p>\n<div style=\"display: block; position: relative; max-width: 640px;\">\n<div style=\"padding-top: 56.25%;\"><iframe style=\"width: 100%; height: 100%; position: absolute; top: 0px; right: 0px; left: 0px;\" src=\"https://players.brightcove.net/1241706627001/RI18xW3bF_default/index.html?videoId=6193961754001&amp;inpoint=&amp;outpoint=&amp;share=yes\" width=\"300\" height=\"150\" allowfullscreen=\"allowfullscreen\" webkitallowfullscreen=\"webkitallowfullscreen\" mozallowfullscreen=\"mozallowfullscreen\" loading=\"lazy\"></iframe></div>\n</div>\n<p><img src=\"https://assets.ldscdn.org/5c/1d/5c1d3fb6e71cd0b968ea7ac0ffd681144685be54/navigation_buttons.png\" alt=\"Decorative Image\" width=\"25\" height=\"25\"> Study chapter 6, \"Far From our Heavenly Home,\" looking for scriptures, truths, principles, prophetic quotes, and specific actions that can answer this focus question.&nbsp;</p>\n<h3>Chapter 7: Joy or Remorse of Conscience</h3>\n<p><strong>Focus Question: How is remorse of conscience a blessing to us when we sin?<br></strong></p>\n<div style=\"display: block; position: relative; max-width: 640px;\">\n<div style=\"padding-top: 56.25%;\"><iframe style=\"width: 100%; height: 100%; position: absolute; top: 0px; right: 0px; left: 0px;\" src=\"https://players.brightcove.net/1241706627001/RI18xW3bF_default/index.html?videoId=2282736506001&amp;inpoint=786&amp;outpoint=888&amp;share=yes\" width=\"300\" height=\"150\" allowfullscreen=\"allowfullscreen\" webkitallowfullscreen=\"webkitallowfullscreen\" mozallowfullscreen=\"mozallowfullscreen\" loading=\"lazy\"></iframe></div>\n</div>\n<p><img src=\"https://assets.ldscdn.org/5c/1d/5c1d3fb6e71cd0b968ea7ac0ffd681144685be54/navigation_buttons.png\" alt=\"Decorative Image\" width=\"25\" height=\"25\"> Study chapter 7, \"Joy or Remorse of Conscience,\" looking for scriptures, truths, principles, prophetic quotes, and specific actions that can answer this focus question.</p>\n<p class=\"action\">Select <strong>Take the Quiz</strong>.</p>\n</div>",
+			"due_week": "4",
+			"workflow_state": "published",
+			"canvas_assignment_id": "3a274a55-881c-f011-9989-000d3a31727d",
+			"submission_type": "Online Quiz"
+		},
+		{
+			"title": "W05 Evaluation",
+			"canvas_course_id": "7b3477f9-da13-f011-998a-000d3a5a5b92",
+			"points_possible_decimal": 1.0,
+			"description": "<p><span>Click the button below to launch the survey in a new tab. If you encounter an error while loading the survey, try opening this assignment in an incognito window, clearing your browser history and cookies, or doing this assignment in a different browser.</span><br><span>If you are trying to access this assignment through the Canvas mobile app, you will need to switch to using a mobile or desktop browser to take the survey.</span></p>",
+			"due_week": "6",
+			"workflow_state": "published",
+			"canvas_assignment_id": "0d581b8f-d329-f011-8c4e-000d3a346ac7",
+			"submission_type": "External Tool"
+		},
+		{
+			"title": "W04 Evaluation",
+			"canvas_course_id": "7b3477f9-da13-f011-998a-000d3a5a5b92",
+			"points_possible_decimal": 1.0,
+			"description": "<p><span>Click the button below to launch the survey in a new tab. If you encounter an error while loading the survey, try opening this assignment in an incognito window, clearing your browser history and cookies, or doing this assignment in a different browser.</span><br><span>If you are trying to access this assignment through the Canvas mobile app, you will need to switch to using a mobile or desktop browser to take the survey.</span></p>",
+			"due_week": "5",
+			"workflow_state": "published",
+			"canvas_assignment_id": "43581b8f-d329-f011-8c4e-000d3a346ac7",
+			"submission_type": "External Tool"
+		},
+		{
+			"title": "W06 Reflect",
+			"canvas_course_id": "cc611f1d-e313-f011-998a-0022480a8a37",
+			"points_possible_decimal": 1.0,
+			"description": "<div class=\"sem2024\">\n<p><img src=\"https://assets.churchofjesuschrist.org/f2/00/f200fa6ee93189a89319f62759c6500ac38d4701/young_woman_reading_scriptures_mongolia.jpeg\" alt=\"Decorative Image\" width=\"640\" height=\"337\"></p>\n<p>“We read in Proverbs the admonition, ‘Ponder the path of thy feet’ (<a class=\"inline_disabled\" href=\"https://www.churchofjesuschrist.org/study/scriptures/ot/prov/4?lang=eng&amp;id=p26#p26\" target=\"_blank\">Proverbs 4:26</a>). As we do, we will have the faith, even the desire, to walk the path which Jesus walked” (President Thomas S. Monson, \"<a class=\"inline_disabled\" href=\"https://www.churchofjesuschrist.org/study/general-conference/2014/10/ponder-the-path-of-thy-feet?lang=eng&amp;id=p28#p28\" target=\"_blank\">Ponder the Path of Thy Feet</a>,\" Ensign or Liahona, Nov. 2014).&nbsp;</p>\n<p style=\"text-align: center;\"><img src=\"https://assets.ldscdn.org/4c/a2/4ca2aa941d855876f827785526a754cda70617d2/symbols_graphic_thinking.png\" alt=\"Decorative Image\" width=\"100\" height=\"100\"></p>\n<h2 style=\"text-align: center;\">Reflect</h2>\n<p>Using your notes from this week, <strong>choose one</strong> of the following prompts and write down your thoughts:</p>\n<ul>\n<li>Share what you know about Jesus Christ that helps you believe He has the power to help you change and feel forgiven.&nbsp;</li>\n<li>Explain why it is more effective to first acknowledge our sins to Heavenly Father and our Savior rather than turning initially to family, friends, recovery programs, or counseling in order to repent. What might be dangerous about relying only on a repentance “checklist”?&nbsp;</li>\n<li>Share how you feel praying vocally can add power to prayer.&nbsp;</li>\n</ul>\n<p class=\"action\">Choose a submission type and select <strong>Submit Assignment</strong>.</p>\n</div>",
+			"due_week": "6",
+			"workflow_state": "published",
+			"canvas_assignment_id": "1ce02751-881c-f011-998a-000d3a346ac7",
+			"submission_type": "Media Recording; Online Text Entry; Online Upload; Online URL"
+		},
+		{
+			"title": "W05 Reflect",
+			"canvas_course_id": "cc611f1d-e313-f011-998a-0022480a8a37",
+			"points_possible_decimal": 1.0,
+			"description": "<div class=\"sem2024\">\n<p><img src=\"https://assets.churchofjesuschrist.org/a6/e8/a6e89a901d4b6d9b0d7f2ce364e0444246754827/woman_using_computer.jpg\" alt=\"Decorative Image\" width=\"640\" height=\"426\"></p>\n<p><em>“We are constantly reminded through the scriptures that we should give the things of God much more than usual superficial consideration. We must ponder them and reach into the very essence of what we are and what we may become” (Elder Joseph B. Wirthlin, \"<a class=\"inline_disabled\" href=\"https://www.churchofjesuschrist.org/study/general-conference/1982/04/pondering-strengthens-the-spiritual-life?lang=eng&amp;id=p10#p10\" target=\"_blank\">Pondering Strengthens the Spiritual Life</a>,\" General Conference, April 1982).&nbsp;</em></p>\n<p style=\"text-align: center;\"><img src=\"https://assets.ldscdn.org/4c/a2/4ca2aa941d855876f827785526a754cda70617d2/symbols_graphic_thinking.png\" alt=\"Decorative Image\" width=\"100\" height=\"100\"></p>\n<h2 style=\"text-align: center;\">Reflect</h2>\n<p>Using your notes from this week, <strong>choose one</strong> of the following prompts and write down your thoughts:</p>\n<ul>\n<li>\n<span class=\"TextRun Highlight SCXW252712328 BCX0\" lang=\"EN-US\" data-contrast=\"none\"><span class=\"NormalTextRun SCXW252712328 BCX0\">Share what you learned about Jesus Christ that increases your desire to repent.</span></span><span class=\"EOP SCXW252712328 BCX0\" data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559685&quot;:1095,&quot;335559739&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span>\n</li>\n<li>\n<span class=\"TextRun Highlight SCXW50492352 BCX0\" lang=\"EN-US\" data-contrast=\"none\"><span class=\"NormalTextRun SCXW50492352 BCX0\">Why do you think </span><span class=\"NormalTextRun SCXW50492352 BCX0\">it's</span><span class=\"NormalTextRun SCXW50492352 BCX0\"> important to know that Jesus Christ was tempted in every way but did not sin? What does that teach you about His character?</span></span><span class=\"EOP SCXW50492352 BCX0\" data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559685&quot;:1095,&quot;335559739&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span>\n</li>\n<li>\n<span class=\"TextRun Highlight SCXW179090105 BCX0\" lang=\"EN-US\" data-contrast=\"none\"><span class=\"NormalTextRun SCXW179090105 BCX0\">Explain what you learned about (or from) the Savior as you studied </span><span class=\"NormalTextRun SCXW179090105 BCX0\">t</span><span class=\"NormalTextRun SCXW179090105 BCX0\">he Atonement of Jesus Christ.</span></span><span class=\"EOP SCXW179090105 BCX0\" data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559685&quot;:1095,&quot;335559739&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span>\n</li>\n</ul>\n<p class=\"action\">Choose a submission type and select <strong>Submit Assignment</strong>.</p>\n</div>",
+			"due_week": "5",
+			"workflow_state": "published",
+			"canvas_assignment_id": "91e02751-881c-f011-998a-000d3a346ac7",
+			"submission_type": "Media Recording; Online Text Entry; Online Upload; Online URL"
+		},
+		{
+			"title": "W02 Activity: Creating Requirements",
+			"canvas_course_id": "7b3477f9-da13-f011-998a-000d3a5a5b92",
+			"points_possible_decimal": 100.0,
+			"description": "<div class=\"byui oct\">\n<p><strong>Complete </strong><a class=\"inline_disabled\" title=\"Link\" href=\"https://byui-cse.github.io/cse270-ww-course/week02/activity_creating_requirements.html\" target=\"_blank\">W02 Activity: Creating Requirements</a>.</p>\n</div>",
+			"due_week": "2",
+			"workflow_state": "published",
+			"canvas_assignment_id": "b3aae0d1-cc1e-f011-998a-000d3a346ac7",
+			"submission_type": "Online Upload"
+		},
+		{
+			"title": "W06 Writing Project: Revision",
+			"canvas_course_id": "ec483a58-e413-f011-998a-0022480a8a37",
+			"points_possible_decimal": 20.0,
+			"description": "<div class=\"byui writ101\">\n<ul>\n<li><strong>Task:</strong><span>&nbsp;</span><span>Complete the writing project for this week</span></li>\n<li><strong>Purpose:</strong><span>&nbsp;</span>Practice revising</li>\n</ul>\n<h2>Instructions</h2>\n<p>Follow the<span>&nbsp;</span><span>instructions in the <a class=\"inline_disabled\" href=\"https://books.byui.edu/writing_in_professional_contexts/w06_writing_project\" target=\"_blank\">W06 Writing Project</a> of your textbook </span>to complete your assignment.</p>\n<p>Submit your W06 Writing Project assignment here.</p>\n<hr>\n<p>This assignment is evaluated using a rubric, take a look at the <a class=\"inline_disabled\" href=\"https://docs.google.com/document/d/e/2PACX-1vRhaaEFgxsEsER149MRbUOa7diQxTDp2D8Di8LHPvZJ3nD9SphW0wK4qHH8ttDKi2Xntj6rhkHp5Dwj/pub\" target=\"_blank\">Rubric Basics</a><span> for more information. Please refer to the rubric before submitting your work.</span></p>\n</div>",
+			"due_week": "6",
+			"workflow_state": "published",
+			"canvas_assignment_id": "edf9ce53-991f-f011-998a-000d3a346ac7",
+			"submission_type": "Online Upload"
+		},
+		{
+			"title": "W04 Draft: Success Interview",
+			"canvas_course_id": "ec483a58-e413-f011-998a-0022480a8a37",
+			"points_possible_decimal": 2.0,
+			"description": "<ul>\n<li><span><strong>Task:</strong>&nbsp;Complete the draft assignment for this week</span></li>\n<li><span><strong>Purpose:</strong>&nbsp;Practice collecting, compiling, and presenting data</span></li>\n</ul>\n<h2><span>Instructions</span></h2>\n<ol style=\"list-style-type: decimal;\">\n<li>\n<span>Submit your draft based on the</span><span> <a class=\"inline_disabled\" href=\"https://books.byui.edu/writing_in_professional_contexts/w04_peer_review\" target=\"_blank\">W04 Draft: Success Interview</a> </span><span>instructions from your textbook.&nbsp;</span>\n</li>\n</ol>\n<h3><span>Next Steps</span></h3>\n<ol style=\"list-style-type: decimal;\">\n<li>\n<span><span>Complete&nbsp;<em><strong>one&nbsp;</strong></em>of the following steps to revise your draft:</span></span>\n<ul>\n<li><span>Find a friend or family member who is knowledgeable about English and have them review your draft and give feedback.</span></li>\n<li>Use a tool to check your grammar like Grammarly (<a class=\"external\" href=\"https://www.grammarly.com/grammar-check\" target=\"_blank\"><span>https://www.grammarly.com/grammar-check</span><span class=\"external_link_icon\" role=\"presentation\"><span class=\"screenreader-only\">Links to an external site.</span></span></a>) and revise based on the feedback.</li>\n<li>Post your assignment on your WhatsApp group and receive feedback from your classmates.</li>\n</ul>\n</li>\n<li><span>At the end of the week, submit your revised draft in <a title=\"W04 Final Submission: Success Interview\" href=\"/courses/14276/assignments/222853\" target=\"_blank\" data-course-type=\"assignments\" data-published=\"true\" data-api-endpoint=\"https://byupw.instructure.com/api/v1/courses/379/assignments/2694\" data-api-returntype=\"Assignment\">W04 Final Submission: Success Interview</a>.</span></li>\n</ol>\n<p>&nbsp;</p>\n<p><span>This assignment is evaluated using a rubric, take a look at the <a class=\"waffle-rich-text-link\" href=\"https://docs.google.com/document/d/e/2PACX-1vRhaaEFgxsEsER149MRbUOa7diQxTDp2D8Di8LHPvZJ3nD9SphW0wK4qHH8ttDKi2Xntj6rhkHp5Dwj/pub\">Rubric Basics</a> for more information. Please refer to the rubric before submitting your work.</span></p>",
+			"due_week": "4",
+			"workflow_state": "published",
+			"canvas_assignment_id": "84face53-991f-f011-998a-000d3a346ac7",
+			"submission_type": "Online Upload"
+		},
+		{
+			"title": "W02 Learning Activity: Requirements and Test Cases",
+			"canvas_course_id": "7b3477f9-da13-f011-998a-000d3a5a5b92",
+			"points_possible_decimal": 20.0,
+			"description": "<div class=\"byui oct\">\n<ul>\n<li><strong>Purpose:</strong> Learn about software testing and how it fits into the Software Development Life Cycle.</li>\n<li><strong>Task:</strong>\n<ul>\n<li>Read Unit 2:<strong> </strong>Requirements and Test Cases (all sections) in&nbsp;<em>Introduction to Software Testing: A Practical Guide.</em>\n<ul>\n<li><a class=\"inline_disabled external\" title=\"Link\" href=\"https://byui-cse.github.io/cse270-course-content/book/unit_2.1.html\" target=\"_blank\">2.1 Gathering Requirements Using the SRS</a></li>\n<li><a class=\"inline_disabled external\" title=\"Link\" href=\"https://byui-cse.github.io/cse270-course-content/book/unit_2.2.html\" target=\"_blank\">2.2 Acceptance Criteria</a></li>\n<li><a class=\"inline_disabled external\" title=\"Link\" href=\"https://byui-cse.github.io/cse270-course-content/book/unit_2.3.html\" target=\"_blank\">2.3 Test Planning</a></li>\n</ul>\n</li>\n<li>Take the quiz after you complete the reading.&nbsp;</li>\n</ul>\n</li>\n</ul>\n<ul>\n<li><strong>Conditions:</strong>&nbsp;You may use the course materials and your notes while taking the quiz.</li>\n</ul>\n</div>",
+			"due_week": "2",
+			"workflow_state": "published",
+			"canvas_assignment_id": "8eb308d4-cc1e-f011-9989-000d3a5a5b92",
+			"submission_type": "Online Quiz"
+		},
+		{
+			"title": "W07 End-of-Course Evaluation",
+			"canvas_course_id": "7b3477f9-da13-f011-998a-000d3a5a5b92",
+			"points_possible_decimal": 1.0,
+			"description": "<p>Click the button below to launch the survey in a new tab. If you encounter an error while loading the survey, try opening this assignment in an incognito window, clearing&nbsp; your browser history and cookies, or doing this assignment in a different browser.</p>\n<p>If you are trying to access this assignment through the Canvas mobile app, you will need to switch to using a mobile or desktop browser to take the survey.</p>",
+			"due_week": "7",
+			"workflow_state": "published",
+			"canvas_assignment_id": "09b408d4-cc1e-f011-9989-000d3a5a5b92",
+			"submission_type": "External Tool"
+		},
+		{
+			"title": "W02 Draft: Professional Statement",
+			"canvas_course_id": "ec483a58-e413-f011-998a-0022480a8a37",
+			"points_possible_decimal": 2.0,
+			"description": "<ul>\n<li><span><strong>Task:</strong> Complete the draft assignment for this week</span></li>\n<li><span><strong>Purpose:</strong> Practice writing for a professional setting</span></li>\n</ul>\n<h2><span>Instructions</span></h2>\n<ol style=\"list-style-type: decimal;\">\n<li>\n<span>Submit your draft based on the</span><span> <a class=\"inline_disabled\" href=\"https://books.byui.edu/writing_in_professional_contexts/w02_peer_review\" target=\"_blank\">W02 Draft: Professional Statement instructions</a> from your textbook.&nbsp;</span>\n</li>\n</ol>\n<h3><span>Next Steps</span></h3>\n<ol style=\"list-style-type: decimal;\">\n<li>\n<span><span>Complete&nbsp;<em><strong>one&nbsp;</strong></em>of the following steps to revise your draft:</span></span>\n<ul>\n<li><span>Find a friend or family member who is knowledgeable about English and have them review your draft and give feedback.</span></li>\n<li>Use a tool to check your grammar like Grammarly (<a class=\"external\" href=\"https://www.grammarly.com/grammar-check\" target=\"_blank\"><span>https://www.grammarly.com/grammar-check</span><span class=\"external_link_icon\" role=\"presentation\"><span class=\"screenreader-only\">Links to an external site.</span></span></a>) and revise based on the feedback.</li>\n<li>Post your assignment on your WhatsApp group and receive feedback from your classmates.</li>\n</ul>\n</li>\n<li><span>At the end of the week, submit your revised draft in<a title=\"W02 Final Draft: Professional Statement\" href=\"https://byupw.instructure.com/courses/14276/assignments/222757\" target=\"_blank\" data-course-type=\"assignments\" data-published=\"true\" data-api-endpoint=\"https://byupw.instructure.com/api/v1/courses/14276/assignments/222757\" data-api-returntype=\"Assignment\"> W02 Final Submission: Professional Statement</a>.</span></li>\n</ol>\n<p>&nbsp;</p>\n<p><span>This assignment is evaluated using a rubric, take a look at the </span><a class=\"waffle-rich-text-link\" href=\"https://docs.google.com/document/d/e/2PACX-1vRhaaEFgxsEsER149MRbUOa7diQxTDp2D8Di8LHPvZJ3nD9SphW0wK4qHH8ttDKi2Xntj6rhkHp5Dwj/pub\">Rubric Basics</a><span> for more information. Please refer to the rubric before submitting your work.</span></p>\n<p>&nbsp;</p>",
+			"due_week": "2",
+			"workflow_state": "published",
+			"canvas_assignment_id": "c643c94f-991f-f011-9989-000d3a5a5b92",
+			"submission_type": "Online Upload"
+		},
+		{
+			"title": "W03 Writing Project: One Message, Two Appeals",
+			"canvas_course_id": "ec483a58-e413-f011-998a-0022480a8a37",
+			"points_possible_decimal": 20.0,
+			"description": "<div class=\"byui writ101\">\n<ul>\n<li>\n<strong>Task:</strong><span>&nbsp;</span><span>Complete the writing project for this week</span>\n</li>\n<li>\n<strong>Purpose:</strong><span>&nbsp;</span>Demonstrate an understanding of literary appeals</li>\n</ul>\n<h2>Instructions</h2>\n<p>Follow the<span>&nbsp;</span><span>instructions in the <a class=\"inline_disabled\" title=\"Link\" href=\"https://books.byui.edu/writing_in_professional_contexts/w03_writing_project\" target=\"_blank\">W03 Writing Project</a>&nbsp;of your textbook&nbsp;</span>to complete your assignment.</p>\n<p>Submit your W03 Writing Project assignment here.</p>\n<hr>\n<p>This assignment is evaluated using a rubric, take a look at the <a class=\"inline_disabled\" href=\"https://docs.google.com/document/d/e/2PACX-1vRhaaEFgxsEsER149MRbUOa7diQxTDp2D8Di8LHPvZJ3nD9SphW0wK4qHH8ttDKi2Xntj6rhkHp5Dwj/pub\" target=\"_blank\">Rubric Basics</a><span> for more information. Please refer to the rubric before submitting your work.</span></p>\n</div>",
+			"due_week": "3",
+			"workflow_state": "published",
+			"canvas_assignment_id": "e776cd55-991f-f011-9989-000d3a5a5b92",
+			"submission_type": "Online Upload"
+		},
+		{
+			"title": "W01 Final Submission: Your 80th Birthday",
+			"canvas_course_id": "ec483a58-e413-f011-998a-0022480a8a37",
+			"points_possible_decimal": 12.0,
+			"description": "<div class=\"byui writ101\">\n<ul>\n<li><span><strong>Task:</strong> Submit a revised version of your draft for this week</span></li>\n<li><span><strong>Purpose:</strong> Gain a better understanding of the writing process</span></li>\n</ul>\n<h2><span>Instructions</span></h2>\n<p><span>Submit your final submission on the</span><span>&nbsp;<a class=\"inline_disabled\" href=\"https://books.byui.edu/writing_in_professional_contexts/w01_peer_review\" target=\"_blank\">W01 Draft: Your 80th Birthday </a>&nbsp;instructions from your textbook.</span></p>\n<hr>\n<p>This assignment is evaluated using a rubric, take a look at the <a class=\"inline_disabled\" href=\"https://docs.google.com/document/d/e/2PACX-1vRhaaEFgxsEsER149MRbUOa7diQxTDp2D8Di8LHPvZJ3nD9SphW0wK4qHH8ttDKi2Xntj6rhkHp5Dwj/pub\" target=\"_blank\">Rubric Basics</a><span> for more information. Please refer to the rubric before submitting your work.</span></p>\n</div>",
+			"due_week": "1",
+			"workflow_state": "published",
+			"canvas_assignment_id": "5b77cd55-991f-f011-9989-000d3a5a5b92",
+			"submission_type": "Online Upload"
+		},
+		{
+			"title": "W01 Gathering",
+			"canvas_course_id": "cc611f1d-e313-f011-998a-0022480a8a37",
+			"points_possible_decimal": 1.0,
+			"description": "<div class=\"sem2024\">\n<p><img src=\"https://assets.churchofjesuschrist.org/bc/5d/bc5d02ef982c8d0f7662b9c81a4669a51b17cc6c/the_prophet_ezekiel_lyle_beddes.png\" alt=\"Decorative Image\" width=\"640\" height=\"428\"></p>\n<p><em>“The Lord wants all of us—not just His prophets—to have the power to speak His word. He wants that for all of us, including for the people you teach (see <a class=\"external\" href=\"https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/1.20-21#p20\" target=\"_blank\">Doctrine and Covenants 1:20–21</a>)” (</em>Teaching in the Savior’s Way<em>, <a class=\"external\" href=\"https://www.churchofjesuschrist.org/study/manual/teaching-in-the-saviors-way-2022/07-part-2/11-invite-diligent-learning.19#19\" target=\"_blank\">26</a>).</em></p>\n<p style=\"text-align: center;\"><img src=\"https://assets.ldscdn.org/b3/31/b3313fcb3a4a818db922f4abbb6a53944dee3c3c/icons_icon.png\" alt=\"Decorative Image\" width=\"100\" height=\"100\"></p>\n<h2 style=\"text-align: center;\">Class Gathering</h2>\n<p>Complete this quiz to report your attendance at this week's class gathering.</p>\n<p class=\"action\">Select <strong>Take the Quiz</strong>.</p>\n</div>",
+			"due_week": "1",
+			"workflow_state": "published",
+			"canvas_assignment_id": "d7603b50-881c-f011-998a-000d3a5a5b92",
+			"submission_type": "Online Quiz"
+		},
+		{
+			"title": "W07 Evaluation",
+			"canvas_course_id": "7b3477f9-da13-f011-998a-000d3a5a5b92",
+			"points_possible_decimal": 1.0,
+			"description": "<p><span>Click the button below to launch the survey in a new tab. If you encounter an error while loading the survey, try opening this assignment in an incognito window, clearing your browser history and cookies, or doing this assignment in a different browser.</span><br><span>If you are trying to access this assignment through the Canvas mobile app, you will need to switch to using a mobile or desktop browser to take the survey.</span></p>",
+			"due_week": "8",
+			"workflow_state": "published",
+			"canvas_assignment_id": "562a898c-d329-f011-8c4e-00224803feda",
+			"submission_type": "External Tool"
+		},
+		{
+			"title": "W03 Evaluation",
+			"canvas_course_id": "7b3477f9-da13-f011-998a-000d3a5a5b92",
+			"points_possible_decimal": 1.0,
+			"description": "<p><span>Click the button below to launch the survey in a new tab. If you encounter an error while loading the survey, try opening this assignment in an incognito window, clearing your browser history and cookies, or doing this assignment in a different browser.</span><br><span>If you are trying to access this assignment through the Canvas mobile app, you will need to switch to using a mobile or desktop browser to take the survey.</span></p>",
+			"due_week": "4",
+			"workflow_state": "published",
+			"canvas_assignment_id": "a02a898c-d329-f011-8c4e-00224803feda",
+			"submission_type": "External Tool"
+		},
+		{
+			"title": "W02 Evaluation",
+			"canvas_course_id": "7b3477f9-da13-f011-998a-000d3a5a5b92",
+			"points_possible_decimal": 0.0,
+			"description": "<p><span>Click the button below to launch the survey in a new tab. If you encounter an error while loading the survey, try opening this assignment in an incognito window, clearing your browser history and cookies, or doing this assignment in a different browser.</span><br><span>If you are trying to access this assignment through the Canvas mobile app, you will need to switch to using a mobile or desktop browser to take the survey.</span></p>",
+			"due_week": "3",
+			"workflow_state": "published",
+			"canvas_assignment_id": "4f708192-d329-f011-8c4e-00224803feda",
+			"submission_type": "External Tool"
+		},
+		{
+			"title": "W06 Gathering",
+			"canvas_course_id": "cc611f1d-e313-f011-998a-0022480a8a37",
+			"points_possible_decimal": 1.0,
+			"description": "<div class=\"sem2024\">\n<p><img src=\"https://assets.churchofjesuschrist.org/42/77/4277bb164d722fd545854768338c39956309f9cb/at_the_well.jpeg\" alt=\"Decorative Image\" width=\"640\" height=\"360\"></p>\n<p><em>“The Lord wants all of us—not just His prophets—to have the power to speak His word. He wants that for all of us, including for the people you teach (see <a class=\"inline_disabled\" href=\"https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/1.20-21#p20\" target=\"_blank\">Doctrine and Covenants 1:20–21</a>)” (</em>Teaching in the Savior’s Way<em>, <a class=\"inline_disabled\" href=\"https://www.churchofjesuschrist.org/study/manual/teaching-in-the-saviors-way-2022/07-part-2/11-invite-diligent-learning.19#19\" target=\"_blank\">26</a>).</em></p>\n<p style=\"text-align: center;\"><img src=\"https://assets.ldscdn.org/b3/31/b3313fcb3a4a818db922f4abbb6a53944dee3c3c/icons_icon.png\" alt=\"Decorative Image\" width=\"100\" height=\"100\"></p>\n<h2 style=\"text-align: center;\">Class Gathering</h2>\n<p>Complete this quiz to report your attendance at this week's class gathering.</p>\n<p class=\"action\">Select <strong>Take the Quiz</strong>.</p>\n</div>",
+			"due_week": "6",
+			"workflow_state": "published",
+			"canvas_assignment_id": "aa51ad52-881c-f011-998a-00224803feda",
+			"submission_type": "Online Quiz"
+		},
+		{
+			"title": "W04 Gathering",
+			"canvas_course_id": "cc611f1d-e313-f011-998a-0022480a8a37",
+			"points_possible_decimal": 1.0,
+			"description": "<div class=\"sem2024\">\n<p><img src=\"https://assets.churchofjesuschrist.org/11/e7/11e789dc0d1511ec9ee7eeeeac1e7c53ea85b1b1/jesus_christ_savior.jpeg\" alt=\"Decorative Image\" width=\"640\" height=\"360\"></p>\n<p><em>“The Lord wants all of us—not just His prophets—to have the power to speak His word. He wants that for all of us, including for the people you teach (see <a class=\"inline_disabled\" href=\"https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/1.20-21#p20\" target=\"_blank\">Doctrine and Covenants 1:20–21</a>)” (</em>Teaching in the Savior’s Way<em>, <a class=\"inline_disabled\" href=\"https://www.churchofjesuschrist.org/study/manual/teaching-in-the-saviors-way-2022/07-part-2/11-invite-diligent-learning.19#19\" target=\"_blank\">26</a>).</em></p>\n<p style=\"text-align: center;\"><img src=\"https://assets.ldscdn.org/b3/31/b3313fcb3a4a818db922f4abbb6a53944dee3c3c/icons_icon.png\" alt=\"Decorative Image\" width=\"100\" height=\"100\"></p>\n<h2 style=\"text-align: center;\">Class Gathering</h2>\n<p>Complete this quiz to report your attendance at this week's class gathering.</p>\n<p class=\"action\">Select <strong>Take the Quiz</strong>.</p>\n</div>",
+			"due_week": "4",
+			"workflow_state": "published",
+			"canvas_assignment_id": "e551ad52-881c-f011-998a-00224803feda",
+			"submission_type": "Online Quiz"
+		},
+		{
+			"title": "W03 Activity: Testing on Multiple Platforms ",
+			"canvas_course_id": "7b3477f9-da13-f011-998a-000d3a5a5b92",
+			"points_possible_decimal": 60.0,
+			"description": "<div class=\"byui oct\">\n<ul>\n<li><strong>Purpose:</strong> This week we learned about testing on multiple platforms and in multiple locales. This quiz will give you the opportunity to demonstrate proficiency in some of these techniques.</li>\n<li><strong>Instructions:</strong> Follow the directions completely and carefully for each question.</li>\n<li><strong>Conditions:</strong>&nbsp;You may use the course materials and your notes while taking the quiz.</li>\n</ul>\n<p>&nbsp;</p>\n</div>",
+			"due_week": "3",
+			"workflow_state": "published",
+			"canvas_assignment_id": "6e5df8d1-cc1e-f011-998a-00224803feda",
+			"submission_type": "Online Quiz"
+		},
+		{
+			"title": "W03 Quiz: Testing Scenarios",
+			"canvas_course_id": "7b3477f9-da13-f011-998a-000d3a5a5b92",
+			"points_possible_decimal": 20.0,
+			"description": "<div class=\"byui oct\">\n<ul>\n<li><strong>Purpose:</strong> This quiz will help you determine how well you understand the different testing types.</li>\n<li><strong>Instructions: </strong>You will be given several testing scenarios. For each scenario, you will match testing actions to the type of testing being performed.<strong></strong></li>\n<li><strong>Conditions:</strong>&nbsp;You may use the course materials and your notes while taking the quiz.</li>\n</ul>\n</div>",
+			"due_week": "3",
+			"workflow_state": "published",
+			"canvas_assignment_id": "a75df8d1-cc1e-f011-998a-00224803feda",
+			"submission_type": "Online Quiz"
+		},
+		{
+			"title": "W01 Activity: Setup Test Management Tools",
+			"canvas_course_id": "7b3477f9-da13-f011-998a-000d3a5a5b92",
+			"points_possible_decimal": 15.0,
+			"description": "<div class=\"byui oct\">\n<p><strong>Complete </strong><a class=\"inline_disabled\" title=\"Link\" href=\"https://byui-cse.github.io/cse270-ww-course/week01/activity_setup.html\" target=\"_blank\">W01 Activity: Setup Test Management Tools</a></p>\n</div>",
+			"due_week": "1",
+			"workflow_state": "published",
+			"canvas_assignment_id": "de5df8d1-cc1e-f011-998a-00224803feda",
+			"submission_type": "Online Quiz"
+		},
+		{
+			"title": "W05 Draft: Writing Interview",
+			"canvas_course_id": "ec483a58-e413-f011-998a-0022480a8a37",
+			"points_possible_decimal": 2.0,
+			"description": "<ul>\n<li><span><strong>Task:</strong>&nbsp;Complete the draft assignment for this week</span></li>\n<li><span><strong>Purpose:</strong>&nbsp;Practice summarizing and analyzing data</span></li>\n</ul>\n<h2><span>Instructions</span></h2>\n<ol style=\"list-style-type: decimal;\">\n<li>\n<span>Submit your draft based on the</span><span> <a class=\"inline_disabled\" title=\"Link\" href=\"https://books.byui.edu/writing_in_professional_contexts/w05_peer_review\" target=\"_blank\">W05 Draft: Writing Interview</a></span><span> instructions from your textbook.&nbsp;</span>\n</li>\n</ol>\n<h3><span>Next Steps</span></h3>\n<ol style=\"list-style-type: decimal;\">\n<li>\n<span>Complete&nbsp;<em><strong>one&nbsp;</strong></em>of the following steps to revise your draft:</span>\n<ul>\n<li><span>Find a friend or family member who is knowledgeable about English and have them review your draft and give feedback.</span></li>\n<li>Use a tool to check your grammar like Grammarly (<a class=\"external\" href=\"https://www.grammarly.com/grammar-check\" target=\"_blank\"><span>https://www.grammarly.com/grammar-check</span><span class=\"external_link_icon\" role=\"presentation\"><span class=\"screenreader-only\">Links to an external site.</span></span></a>) and revise based on the feedback.</li>\n<li>Post your assignment on your WhatsApp group and receive feedback from your classmates.</li>\n</ul>\n</li>\n<li><span>At the end of the week, submit your revised draft in <a title=\"W05 Final Draft: Writing Interview\" href=\"/courses/14276/assignments/222893\" target=\"_blank\" data-course-type=\"assignments\" data-published=\"true\" data-api-endpoint=\"https://byupw.instructure.com/api/v1/courses/379/assignments/2697\" data-api-returntype=\"Assignment\">W05 Final Submission: Writing Interview</a>.</span></li>\n</ol>\n<p>&nbsp;</p>\n<p><span>This assignment is evaluated using a rubric, take a look at the <a class=\"waffle-rich-text-link\" href=\"https://docs.google.com/document/d/e/2PACX-1vRhaaEFgxsEsER149MRbUOa7diQxTDp2D8Di8LHPvZJ3nD9SphW0wK4qHH8ttDKi2Xntj6rhkHp5Dwj/pub\">Rubric Basics</a> for more information. Please refer to the rubric before submitting your work.</span></p>",
+			"due_week": "5",
+			"workflow_state": "published",
+			"canvas_assignment_id": "af1ef051-991f-f011-998a-00224803feda",
+			"submission_type": "Online Upload"
+		},
+		{
+			"title": "W05 Study & Quiz",
+			"canvas_course_id": "ec483a58-e413-f011-998a-0022480a8a37",
+			"points_possible_decimal": 20.0,
+			"description": "<div class=\"byui writ101\">\n<ul>\n<li><strong>Task:</strong><span>&nbsp;</span>Study the chapter and complete the writing journal and this quiz</li>\n<li><strong>Purpose:</strong><span>&nbsp;</span>Assess your knowledge of the chapter</li>\n</ul>\n<h2>Conditions</h2>\n<ol>\n<li>Read the <a class=\"inline_disabled\" title=\"Link\" href=\"https://books.byui.edu/writing_in_professional_contexts/w05\" target=\"_blank\">Week 5&nbsp;chapter.</a></li>\n<li>Complete the <a class=\"inline_disabled\" href=\"https://books.byui.edu/writing_in_professional_contexts/w05_reading_journal\" target=\"_blank\">W05 Reading Journal.</a></li>\n<li>Take the quiz.</li>\n</ol>\n<ol>\n<li style=\"list-style-type: none;\">\n<ul>\n<li><span>You have only two attempts.</span></li>\n<li><span>You may use your textbook.</span></li>\n</ul>\n</li>\n</ol>\n</div>",
+			"due_week": "5",
+			"workflow_state": "published",
+			"canvas_assignment_id": "f91ef051-991f-f011-998a-00224803feda",
+			"submission_type": "Online Quiz"
+		},
+		{
+			"title": "W01 Draft: Your 80th Birthday",
+			"canvas_course_id": "ec483a58-e413-f011-998a-0022480a8a37",
+			"points_possible_decimal": 2.0,
+			"description": "<ul>\n<li><span><strong>Task:</strong> Complete the draft assignment for this week</span></li>\n<li><span><strong>Purpose:</strong> Demonstrate a knowledge of basic writing skills&nbsp;</span></li>\n</ul>\n<h2><span>Instructions</span></h2>\n<ol style=\"list-style-type: decimal;\">\n<li>\n<span>Submit your draft based on the <a class=\"inline_disabled\" title=\"Link\" href=\"https://books.byui.edu/writing_in_professional_contexts/w01_peer_review\" target=\"_blank\">W01 Draft: Your 80th Birthday</a> instructions</span><span> from your textbook.&nbsp;</span>\n</li>\n</ol>\n<h3><span>Next Steps</span></h3>\n<ol style=\"list-style-type: decimal;\">\n<li>\n<span><span>Complete&nbsp;<em><strong>one&nbsp;</strong></em>of the following steps to revise your draft:</span></span>\n<ul>\n<li><span>Find a friend or family member who is knowledgeable about English and have them review your draft and give feedback.</span></li>\n<li>Use a tool to check your grammar like Grammarly (<a class=\"external\" href=\"https://www.grammarly.com/grammar-check\" target=\"_blank\"><span>https://www.grammarly.com/grammar-check</span><span class=\"external_link_icon\" role=\"presentation\"><span class=\"screenreader-only\">Links to an external site.</span></span></a>) and revise based on the feedback.</li>\n<li>Post your assignment on your WhatsApp group and receive feedback from your classmates.</li>\n</ul>\n</li>\n<li><span>At the end of the week, submit your revised draft in <a title=\"W01 Final Draft: Your Obituary\" href=\"/courses/14276/assignments/222723\" target=\"_blank\" data-course-type=\"assignments\" data-published=\"true\" data-api-endpoint=\"https://byupw.instructure.com/api/v1/courses/379/assignments/2684\" data-api-returntype=\"Assignment\">W01 Final Submission: Your 80th Birthday.</a></span></li>\n</ol>\n<p>&nbsp;</p>\n<p><span>This assignment is evaluated using a rubric, take a look at the </span><a class=\"waffle-rich-text-link\" href=\"https://docs.google.com/document/d/e/2PACX-1vRhaaEFgxsEsER149MRbUOa7diQxTDp2D8Di8LHPvZJ3nD9SphW0wK4qHH8ttDKi2Xntj6rhkHp5Dwj/pub\">Rubric Basics</a><span> for more information. Please refer to the rubric before submitting your work.</span></p>\n<p>&nbsp;</p>",
+			"due_week": "1",
+			"workflow_state": "published",
+			"canvas_assignment_id": "451ff051-991f-f011-998a-00224803feda",
+			"submission_type": "Online Upload"
+		},
+		{
+			"title": "W05 Final Submission: Writing Interview",
+			"canvas_course_id": "ec483a58-e413-f011-998a-0022480a8a37",
+			"points_possible_decimal": 12.0,
+			"description": "<div class=\"byui writ101\">\n<ul>\n<li><span><strong>Task:</strong>&nbsp;Submit a revised version of your draft for this week</span></li>\n<li><span><strong>Purpose:</strong>&nbsp;Gain a better understanding of the writing process</span></li>\n</ul>\n<h2><span>Instructions</span></h2>\n<p><span>Submit your final draft based on the</span><span>&nbsp;<a class=\"inline_disabled external\" title=\"Link\" href=\"https://books.byui.edu/writing_in_professional_contexts/w05_peer_review\" target=\"_blank\">W05 Draft: Writing Interview</a></span><span><span class=\"external_link_icon\" role=\"presentation\"><span class=\"screenreader-only\">Links to an external site.</span></span>&nbsp;instructions from your textbook.</span></p>\n<hr>\n<p>This assignment is evaluated using a rubric, take a look at the <a class=\"inline_disabled\" href=\"https://docs.google.com/document/d/e/2PACX-1vRhaaEFgxsEsER149MRbUOa7diQxTDp2D8Di8LHPvZJ3nD9SphW0wK4qHH8ttDKi2Xntj6rhkHp5Dwj/pub\" target=\"_blank\">Rubric Basics</a><span> for more information. Please refer to the rubric before submitting your work.</span></p>\n</div>",
+			"due_week": "5",
+			"workflow_state": "published",
+			"canvas_assignment_id": "0b64e857-991f-f011-998a-00224803feda",
+			"submission_type": "Online Upload"
+		},
+		{
+			"title": "W01 Quiz: Course Expectations",
+			"canvas_course_id": "7b3477f9-da13-f011-998a-000d3a5a5b92",
+			"points_possible_decimal": 10.0,
+			"description": "<div class=\"byui oct\">\n    <ul>\n        <li><strong>Purpose:&nbsp;</strong>To succeed in this class, it is essential you understand how to navigate this course and Canvas. This quiz will allow you to better explore and learn about the expectations of this course.</li>\n        <li><strong>Tasks:</strong>\n            <ul>\n                <li><a class=\"inline_disabled\" href=\"https://byui-cse.github.io/cse270-ww-course/week01/course_intro.html\" target=\"_blank\">Read course introduction</a></li>\n                <li><a title=\"Syllabus\" href=\"/courses/13510/assignments/syllabus\" data-course-type=\"navigation\">Review the syllabus</a>.</li>\n                <li>Complete this quiz.</li>\n            </ul>\n        </li>\n        <li><strong>Conditions:</strong>\n            <ul>\n                <li>This quiz is open notes and open book quiz.</li>\n                <li>This quiz is not timed.</li>\n                <li>Please take the time to find all of the items in the questions.</li>\n                <li>Answer the questions to the best of your ability.</li>\n            </ul>\n        </li>\n    </ul>\n</div>",
+			"due_week": "1",
+			"workflow_state": "published",
+			"canvas_assignment_id": "a1e0a0d2-cc1e-f011-998a-002248084b3a",
+			"submission_type": "Online Quiz"
+		},
+		{
+			"title": "W05 Activity: Fault Injection Test",
+			"canvas_course_id": "7b3477f9-da13-f011-998a-000d3a5a5b92",
+			"points_possible_decimal": 48.0,
+			"description": "<div class=\"byui oct\">\n<h2><strong>Instructions:</strong></h2>\n<ul>\n<li>Complete the <a class=\"inline_disabled\" title=\"Link\" href=\"https://byui-cse.github.io/cse270-ww-course/week05/activity_fault_injection_test.html\" target=\"_blank\">W05 Activity: Fault Injection Test</a> activity.</li>\n<li>After preparing your test system answer the questions in the quiz.</li>\n</ul>\n<h2><strong>Conditions:</strong></h2>\n<ul>\n<li>You will need to use your system under test to complete the quiz.</li>\n<li>You may use the course materials and your notes while taking the quiz.</li>\n</ul>\n</div>",
+			"due_week": "5",
+			"workflow_state": "published",
+			"canvas_assignment_id": "17e1a0d2-cc1e-f011-998a-002248084b3a",
+			"submission_type": "Online Quiz"
+		},
+		{
+			"title": "W03 Learning Activity: Building and Executing Effective Tests",
+			"canvas_course_id": "7b3477f9-da13-f011-998a-000d3a5a5b92",
+			"points_possible_decimal": 20.0,
+			"description": "<div class=\"byui oct\">\n<ul>\n<li><strong>Purpose:</strong> Learn how to write and execute effective tests.</li>\n<li><strong>Task:</strong>\n<ul>\n<li>Read Unit 3: Building and Executing Effective Tests (all sections)&nbsp;in&nbsp;<em>Introduction to Software Testing: A Practical Guide.</em>\n<ul>\n<li><a class=\"inline_disabled\" title=\"Link\" href=\"https://byui-cse.github.io/cse270-course-content/book/unit_3.1.html\" target=\"_blank\">3.1 Tester Mindset vs. Developer Mindset</a></li>\n<li><a class=\"inline_disabled\" title=\"Link\" href=\"https://byui-cse.github.io/cse270-course-content/book/unit_3.2.html\" target=\"_blank\">3.2 Testing Methods Explained</a></li>\n<li><a class=\"inline_disabled\" title=\"Link\" href=\"https://byui-cse.github.io/cse270-course-content/book/unit_3.3.html\" target=\"_blank\">3.3 Defect Reporting</a></li>\n<li><a class=\"inline_disabled\" title=\"Link\" href=\"https://byui-cse.github.io/cse270-course-content/book/unit_3.4.html\" target=\"_blank\">3.4 Multi-Platform Testing</a></li>\n</ul>\n</li>\n<li>Take the quiz after you complete the reading.</li>\n</ul>\n</li>\n</ul>\n<ul>\n<li><strong>Conditions:</strong>&nbsp;You may use the course materials and your notes while taking the quiz.</li>\n</ul>\n</div>",
+			"due_week": "3",
+			"workflow_state": "published",
+			"canvas_assignment_id": "4ee1a0d2-cc1e-f011-998a-002248084b3a",
+			"submission_type": "Online Quiz"
+		},
+		{
+			"title": "W03 Student Feedback to Instructor",
+			"canvas_course_id": "7b3477f9-da13-f011-998a-000d3a5a5b92",
+			"points_possible_decimal": 1.0,
+			"description": "<p>Select the button below to launch the survey in a new tab. If you encounter an error while loading the survey, try opening this assignment in an incognito window, clearing your browser history and cookies, or doing this assignment in a different browser.</p>\n<p>If you are trying to access this assignment through the Canvas mobile app, you will need to switch to using a mobile or desktop browser to take the survey.</p>",
+			"due_week": "3",
+			"workflow_state": "published",
+			"canvas_assignment_id": "c4e1a0d2-cc1e-f011-998a-002248084b3a",
+			"submission_type": "External Tool"
+		},
+		{
+			"title": "W01 Writing Project: One Story, Two Audiences ",
+			"canvas_course_id": "ec483a58-e413-f011-998a-0022480a8a37",
+			"points_possible_decimal": 20.0,
+			"description": "<div class=\"byui writ101\">\n<ul>\n<li><strong>Task:</strong> <span>Complete the writing project for this week</span></li>\n<li><strong>Purpose:</strong> Demonstrate an understanding of changing your writing for your audience</li>\n</ul>\n<h2>Instructions</h2>\n<p>Follow the<span>&nbsp;</span><span>instructions in the <a class=\"inline_disabled\" title=\"Link\" href=\"https://books.byui.edu/writing_in_professional_contexts/w01_writing_project\" target=\"_blank\">W01 Writing Project</a>&nbsp;of your textbook&nbsp;</span>to complete your assignment.</p>\n<p>Submit your W01 Writing Project assignment here.</p>\n<hr>\n<p>This assignment is evaluated using a rubric, take a look at the <a class=\"inline_disabled\" href=\"https://docs.google.com/document/d/e/2PACX-1vRhaaEFgxsEsER149MRbUOa7diQxTDp2D8Di8LHPvZJ3nD9SphW0wK4qHH8ttDKi2Xntj6rhkHp5Dwj/pub\" target=\"_blank\">Rubric Basics</a><span> for more information. Please refer to the rubric before submitting your work.</span></p>\n</div>",
+			"due_week": "1",
+			"workflow_state": "published",
+			"canvas_assignment_id": "53e96c53-991f-f011-998a-002248084b3a",
+			"submission_type": "Online Upload"
+		},
+		{
+			"title": "Start the Course",
+			"canvas_course_id": "cc611f1d-e313-f011-998a-0022480a8a37",
+			"points_possible_decimal": 1.0,
+			"description": "<div class=\"sem2024\">\n<p><img id=\"54339040\" style=\"display: block; margin-left: auto; margin-right: auto;\" src=\"https://assets.churchofjesuschrist.org/dd/9a/dd9a7716b4c4847fce9fc25d50d18e3a91927101/ensign_magazine_september_2017_jesus_forgiveness.jpeg\" alt=\"Decorative Image\" width=\"640\" height=\"337\"></p>\n<p style=\"font-size: 10pt;\"><em>Forgiven</em>, by Greg K. Olsen</p>\n<p>This course is designed to help you:</p>\n<ul>\n<li>explain what repentance is, why you should repent, and how to repent;</li>\n<li>identify barriers to repentance and forgiveness and how to overcome them;</li>\n<li>recognize how, and from whom, forgiveness of sin comes;</li>\n<li>feel increased faith and trust in Heavenly Father and Jesus Christ and have a greater desire to repent; and</li>\n<li>answer questions about repentance and forgiveness by turning to the words of scripture and the prophets.</li>\n</ul>\n<p>You will achieve these outcomes as you study the class preparation material, complete the weekly learning activities, participate in discussions inside and outside of class, and apply what you learn in your life.</p>\n<h2>Weekly Learning Activities</h2>\n<h3>Connect</h3>\n<p>Get to know your teacher and classmates by talking about anything that’s on your mind!</p>\n<h3>Study</h3>\n<p>Complete Study activities prior to attending your weekly class gatherings. This will prepare you for a meaningful class gathering experience.</p>\n<h3>Gathering</h3>\n<p>Attend and participate fully in the weekly class gatherings. Report on your attendance in the quiz.</p>\n<h3>Reflect</h3>\n<p>Complete the Reflect activities after each gathering. These activities will help you remember what you studied and discussed in your gatherings. They will also help you apply what you are learning in your life.</p>\n<h2>Required Materials</h2>\n<ul>\n<li>Regular access to a computer or device with a reliable internet connection</li>\n<li>Webcam (or mobile device camera) and working microphone (or headset)</li>\n<li>Updated Canvas account (see instructions in “<a title=\"Set Up Canvas\" href=\"LINK.PLACEHOLDER_8d53002afc04a7aa901d425f55ee4450\" target=\"_blank\" data-course-type=\"wikiPages\" data-published=\"true\">Set Up Canvas</a>”)</li>\n<li>Access to ChurchofJesusChrist.org or the Gospel Library app</li>\n</ul>\n<h2>Receiving Course Credit</h2>\n<p>To receive credit for completing the course, students are required to:</p>\n<ul>\n<li>Complete at least 75 percent of the assigned readings (Study)</li>\n<li>Attend at least 75 percent of the class gatherings held (Gathering)</li>\n<li>Complete at least 75 percent of the end of week learning activities (Reflect)</li>\n</ul>\n<h2>Confirm You Are Ready</h2>\n<p>Take this quiz to confirm you are ready to start the course!</p>\n<p><em>NOTE: This quiz must be completed to access the course activities.</em></p>\n<p class=\"action\">Select&nbsp;<strong>Take the Quiz</strong>.</p>\n</div>",
+			"due_week": "1",
+			"workflow_state": "published",
+			"canvas_assignment_id": "118bca54-881c-f011-998a-00224809c5a9",
+			"submission_type": "Online Quiz"
+		},
+		{
+			"title": "W06 Assignment: Integration Tests using ChatGPT",
+			"canvas_course_id": "7b3477f9-da13-f011-998a-000d3a5a5b92",
+			"points_possible_decimal": 25.0,
+			"description": "<div class=\"byui oct\">\n<p><strong>Complete </strong>the <a class=\"inline_disabled\" href=\"https://byui-cse.github.io/cse270-ww-course/week06/prove_tests_with_chatgpt.html\" target=\"_blank\">W06 Prove: Integration Tests using ChatGPT</a> activity.</p>\n</div>",
+			"due_week": "6",
+			"workflow_state": "published",
+			"canvas_assignment_id": "ea35d5d4-cc1e-f011-998a-00224809c5a9",
+			"submission_type": "Online Upload"
+		},
+		{
+			"title": "W04 Activity: End-To-End Testing",
+			"canvas_course_id": "7b3477f9-da13-f011-998a-000d3a5a5b92",
+			"points_possible_decimal": 100.0,
+			"description": "<div class=\"byui oct\">\n<p>Complete the <a class=\"inline_disabled\" href=\"https://byui-cse.github.io/cse270-ww-course/week04/activity_end_to_end_testing.html\" target=\"_blank\">W04 Activity: End-To-End Testing</a> activity.</p>\n</div>",
+			"due_week": "4",
+			"workflow_state": "published",
+			"canvas_assignment_id": "2836d5d4-cc1e-f011-998a-00224809c5a9",
+			"submission_type": "Online Upload"
+		},
+		{
+			"title": "W04 Study & Quiz",
+			"canvas_course_id": "ec483a58-e413-f011-998a-0022480a8a37",
+			"points_possible_decimal": 20.0,
+			"description": "<div class=\"byui writ101\">\n<ul>\n<li><strong>Task:</strong><span>&nbsp;</span>Study the chapter and complete the writing journal and this quiz</li>\n<li><strong>Purpose:</strong><span>&nbsp;</span>Assess your knowledge of the chapter</li>\n</ul>\n<h2>Conditions</h2>\n<ol>\n<li>Read the<span> <a class=\"inline_disabled\" href=\"https://books.byui.edu/writing_in_professional_contexts/w04\" target=\"_blank\">Week 4 Chapter</a></span></li>\n<li>Complete the <a class=\"inline_disabled\" href=\"https://books.byui.edu/writing_in_professional_contexts/w04_reading_journal\" target=\"_blank\">W04 Reading Journal.</a></li>\n<li>Take the quiz.</li>\n</ol>\n<ol>\n<li style=\"list-style-type: none;\">\n<ul>\n<li><span>You have only two attempts.</span></li>\n<li><span>You may use your textbook.</span></li>\n</ul>\n</li>\n</ol>\n</div>",
+			"due_week": "4",
+			"workflow_state": "published",
+			"canvas_assignment_id": "ce232b52-991f-f011-998a-00224809c5a9",
+			"submission_type": "Online Quiz"
+		},
+		{
+			"title": "W04 Writing Project: Personal History Project",
+			"canvas_course_id": "ec483a58-e413-f011-998a-0022480a8a37",
+			"points_possible_decimal": 20.0,
+			"description": "<div class=\"byui writ101\">\n<ul>\n<li><strong>Task:</strong><span>&nbsp;</span><span>Complete the writing project for this week</span></li>\n<li><strong>Purpose:</strong><span>&nbsp;</span>Practice writing an essay</li>\n</ul>\n<h2>Instructions</h2>\n<p>Follow the<span>&nbsp;</span><span>instructions in the <a class=\"inline_disabled\" href=\"https://books.byui.edu/writing_in_professional_contexts/w04_writing_project\" target=\"_blank\">W04 Writing Project</a> of your textbook </span>to complete your assignment.</p>\n<p>Submit your W04 Writing Project assignment here.</p>\n<hr>\n<p>This assignment is evaluated using a rubric, take a look at the <a class=\"inline_disabled\" href=\"https://docs.google.com/document/d/e/2PACX-1vRhaaEFgxsEsER149MRbUOa7diQxTDp2D8Di8LHPvZJ3nD9SphW0wK4qHH8ttDKi2Xntj6rhkHp5Dwj/pub\" target=\"_blank\">Rubric Basics</a><span> for more information. Please refer to the rubric before submitting your work.</span></p>\n</div>",
+			"due_week": "4",
+			"workflow_state": "published",
+			"canvas_assignment_id": "0b242b52-991f-f011-998a-00224809c5a9",
+			"submission_type": "Online Upload"
+		},
+		{
+			"title": "W05 Writing Project: Personal Narrative",
+			"canvas_course_id": "ec483a58-e413-f011-998a-0022480a8a37",
+			"points_possible_decimal": 20.0,
+			"description": "<div class=\"byui writ101\">\n<ul>\n<li><strong>Task:</strong><span>&nbsp;</span><span>Complete the writing project for this week</span></li>\n<li><strong>Purpose:</strong><span>&nbsp;</span>Practice writing with a narrative</li>\n</ul>\n<h2>Instructions</h2>\n<p>Follow the<span>&nbsp;</span><span>instructions in the <a class=\"inline_disabled\" href=\"https://books.byui.edu/writing_in_professional_contexts/w05_writing_project\" target=\"_blank\">W05 Writing Project</a> of your textbook </span>to complete your assignment.</p>\n<p>Submit your W05 Writing Project assignment here.</p>\n<hr>\n<p>This assignment is evaluated using a rubric, take a look at the <a class=\"inline_disabled\" href=\"https://docs.google.com/document/d/e/2PACX-1vRhaaEFgxsEsER149MRbUOa7diQxTDp2D8Di8LHPvZJ3nD9SphW0wK4qHH8ttDKi2Xntj6rhkHp5Dwj/pub\" target=\"_blank\">Rubric Basics</a><span> for more information. Please refer to the rubric before submitting your work.</span></p>\n</div>",
+			"due_week": "5",
+			"workflow_state": "published",
+			"canvas_assignment_id": "4a242b52-991f-f011-998a-00224809c5a9",
+			"submission_type": "Online Upload"
+		},
+		{
+			"title": "W03 Final Submission: Email for Help",
+			"canvas_course_id": "ec483a58-e413-f011-998a-0022480a8a37",
+			"points_possible_decimal": 12.0,
+			"description": "<div class=\"byui writ101\">\n<ul>\n<li><span><strong>Task:</strong>&nbsp;Submit a revised version of your draft for this week</span></li>\n<li><span><strong>Purpose:</strong>&nbsp;Gain a better understanding of the writing process</span></li>\n</ul>\n<h2><span>Instructions</span></h2>\n<p><span>Submit your final draft based on the</span><span> <a class=\"inline_disabled\" title=\"Link\" href=\"https://books.byui.edu/writing_in_professional_contexts/w03_peer_review\" target=\"_blank\">W03 Draft: Email for Help</a> </span><span>instructions from your textbook.</span></p>\n<hr>\n<p>This assignment is evaluated using a rubric, take a look at the <a class=\"inline_disabled\" href=\"https://docs.google.com/document/d/e/2PACX-1vRhaaEFgxsEsER149MRbUOa7diQxTDp2D8Di8LHPvZJ3nD9SphW0wK4qHH8ttDKi2Xntj6rhkHp5Dwj/pub\" target=\"_blank\">Rubric Basics</a><span> for more information. Please refer to the rubric before submitting your work.</span></p>\n</div>",
+			"due_week": "3",
+			"workflow_state": "published",
+			"canvas_assignment_id": "c9e42558-991f-f011-998a-00224809c5a9",
+			"submission_type": "Online Upload"
+		},
+		{
+			"title": "W01 Evaluation",
+			"canvas_course_id": "7b3477f9-da13-f011-998a-000d3a5a5b92",
+			"points_possible_decimal": 1.0,
+			"description": "<p><span>Click the button below to launch the survey in a new tab. If you encounter an error while loading the survey, try opening this assignment in an incognito window, clearing your browser history and cookies, or doing this assignment in a different browser.</span></p>\n<p><span>If you are trying to access this assignment through the Canvas mobile app, you will need to switch to using a mobile or desktop browser to take the survey.</span></p>",
+			"due_week": "2",
+			"workflow_state": "published",
+			"canvas_assignment_id": "ff21758e-d329-f011-8c4e-0022480a8a37",
+			"submission_type": "External Tool"
+		},
+		{
+			"title": "W05 Gathering",
+			"canvas_course_id": "cc611f1d-e313-f011-998a-0022480a8a37",
+			"points_possible_decimal": 1.0,
+			"description": "<div class=\"sem2024\">\n    <p><img src=\"https://assets.churchofjesuschrist.org/97/ab/97ab7fca60b10a6d36310fcedbfd39cbce22ffe1/in_the_beginning_new_starts.jpeg\" alt=\"Decorative Image\" width=\"640\" height=\"360\"></p>\n    <p><em>“The Lord wants all of us—not just His prophets—to have the power to speak His word. He wants that for all of us, including for the people you teach (see <a class=\"inline_disabled\" href=\"https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/1.20-21#p20\" target=\"_blank\">Doctrine and Covenants 1:20–21</a>)” (</em>Teaching in the Savior’s Way<em>, <a class=\"inline_disabled\" href=\"https://www.churchofjesuschrist.org/study/manual/teaching-in-the-saviors-way-2022/07-part-2/11-invite-diligent-learning.19#19\" target=\"_blank\">26</a>).</em></p>\n    <p style=\"text-align: center;\"><img src=\"https://assets.ldscdn.org/b3/31/b3313fcb3a4a818db922f4abbb6a53944dee3c3c/icons_icon.png\" alt=\"Decorative Image\" width=\"100\" height=\"100\"></p>\n    <h2 style=\"text-align: center;\">Class Gathering</h2>\n    <p>Complete this quiz to report your attendance at this week's class gathering.</p>\n    <p class=\"action\">Select <strong>Take the Quiz</strong>.</p>\n</div>",
+			"due_week": "5",
+			"workflow_state": "published",
+			"canvas_assignment_id": "79716054-881c-f011-998a-0022480a8a37",
+			"submission_type": "Online Quiz"
+		},
+		{
+			"title": "W07 Gathering",
+			"canvas_course_id": "cc611f1d-e313-f011-998a-0022480a8a37",
+			"points_possible_decimal": 1.0,
+			"description": "<div class=\"sem2024\">\n<p><img src=\"https://assets.churchofjesuschrist.org/35/e4/35e40c7911f511ec824feeeeac1ed92796d50422/mount_timpanogos_utah_temple_reading_scriptures.jpeg\" alt=\"Decorative Image\" width=\"640\" height=\"360\"></p>\n<p><em>“The Lord wants all of us—not just His prophets—to have the power to speak His word. He wants that for all of us, including for the people you teach (see <a class=\"inline_disabled\" href=\"https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/1.20-21#p20\" target=\"_blank\">Doctrine and Covenants 1:20–21</a>)” (</em>Teaching in the Savior’s Way<em>, <a class=\"inline_disabled\" href=\"https://www.churchofjesuschrist.org/study/manual/teaching-in-the-saviors-way-2022/07-part-2/11-invite-diligent-learning.19#19\" target=\"_blank\">26</a>).</em></p>\n<p style=\"text-align: center;\"><img src=\"https://assets.ldscdn.org/b3/31/b3313fcb3a4a818db922f4abbb6a53944dee3c3c/icons_icon.png\" alt=\"Decorative Image\" width=\"100\" height=\"100\"></p>\n<h2 style=\"text-align: center;\">Class Gathering</h2>\n<p>Complete this quiz to report your attendance at this week's class gathering.</p>\n<p class=\"action\">Select <strong>Take the Quiz</strong>.</p>\n</div>",
+			"due_week": "7",
+			"workflow_state": "published",
+			"canvas_assignment_id": "bb716054-881c-f011-998a-0022480a8a37",
+			"submission_type": "Online Quiz"
+		},
+		{
+			"title": "W07 Study",
+			"canvas_course_id": "cc611f1d-e313-f011-998a-0022480a8a37",
+			"points_possible_decimal": 1.0,
+			"description": "<div class=\"sem2024\">\n<p><img src=\"https://assets.churchofjesuschrist.org/b7/38/b738b67144b511edb1e4eeeeac1e2a254a968761/woman_taken_in_adultery.jpeg\" alt=\"Decorative Image\" width=\"640\" height=\"336\"></p>\n<p><img src=\"https://assets.ldscdn.org/db/c0/dbc0a6a182c2963ea3979dcbc45a771be86ccef5/navigation_buttons.png\" alt=\"Decorative Image\" width=\"25\" height=\"25\">&nbsp;<em>Prepare to learn by listening to a <a class=\"inline_disabled\" href=\"https://www.churchofjesuschrist.org/study/manual/hymns\" target=\"_blank\">hymn or song</a>. <img src=\"https://assets.ldscdn.org/9f/76/9f76fb4ae89e96c016abab108e22e9fed5e0a4a3/navigation_buttons.png\" alt=\"Decorative Image\" width=\"25\" height=\"25\"> Create a note in the <a class=\"inline_disabled\" href=\"https://www.churchofjesuschrist.org/notes\" target=\"_blank\">Notes section of Gospel Library</a> to record your thoughts and impressions. Begin with prayer.</em></p>\n<p>While Heavenly Father and Jesus Christ are urging you to come to them, the adversary is doing everything in his power to thwart this goal. Satan does not want you to experience the joy of repenting. In chapters 11 and 12, you will learn how to recognize the adversary's deceptions so that you can be prepared to overcome them.</p>\n<p><img style=\"display: block; margin-left: auto; margin-right: auto;\" src=\"https://assets.churchofjesuschrist.org/77/18/77181a6cf64b11eba709eeeeac1e4cdec648d1e6/icon_reading_scriptures.png\" alt=\"Decorative Image\" width=\"100\" height=\"102\"></p>\n<h2 style=\"text-align: center;\">Study</h2>\n<p>&nbsp;</p>\n<h3>Chapter 11: The Devil’s Throat</h3>\n<p><strong>Focus Question: How can we recognize and resist the adversary’s deceptions.</strong></p>\n<div style=\"display: block; position: relative; max-width: 640px;\">\n<div style=\"padding-top: 56.25%;\"><iframe style=\"width: 100%; height: 100%; position: absolute; top: 0px; right: 0px; left: 0px;\" src=\"https://players.brightcove.net/1241706627001/RI18xW3bF_default/index.html?videoId=6193957968001&amp;inpoint=&amp;outpoint=&amp;share=yes\" width=\"300\" height=\"150\" allowfullscreen=\"allowfullscreen\" webkitallowfullscreen=\"webkitallowfullscreen\" mozallowfullscreen=\"mozallowfullscreen\" loading=\"lazy\"></iframe></div>\n</div>\n<p><img src=\"https://assets.ldscdn.org/5c/1d/5c1d3fb6e71cd0b968ea7ac0ffd681144685be54/navigation_buttons.png\" alt=\"Decorative Image\" width=\"25\" height=\"25\"> Study chapter 11, \"<span class=\"TextRun Highlight MacChromeBold SCXW170689234 BCX0\" lang=\"EN\" data-contrast=\"none\"><span class=\"NormalTextRun SCXW170689234 BCX0\" data-ccp-parastyle=\"heading 3\">The Devil’s Throat</span></span>,\" looking for scriptures, truths, principles, prophetic quotes, and specific actions that can answer this focus question.&nbsp;</p>\n<h3>Chapter 12: Twin Bullies Wanting to Prevent our Repentance</h3>\n<p><strong>Focus Question: What would you teach a friend about fear, pride and the Savior from chapter 12 if he or she were worried about repenting?</strong></p>\n<p><img src=\"https://assets.ldscdn.org/5c/1d/5c1d3fb6e71cd0b968ea7ac0ffd681144685be54/navigation_buttons.png\" alt=\"Decorative Image\" width=\"25\" height=\"25\"> Study chapter 12, \"Twin Bullies Wanting to Prevent our Repentance,\" looking for scriptures, truths, principles, prophetic quotes, and specific actions that can answer this focus question.</p>\n<p class=\"action\">Select <strong>Take the Quiz</strong>.</p>\n</div>",
+			"due_week": "7",
+			"workflow_state": "published",
+			"canvas_assignment_id": "e3716054-881c-f011-998a-0022480a8a37",
+			"submission_type": "Online Quiz"
+		},
+		{
+			"title": "W05 Study",
+			"canvas_course_id": "cc611f1d-e313-f011-998a-0022480a8a37",
+			"points_possible_decimal": 1.0,
+			"description": "<div class=\"sem2024\">\n<p><img src=\"https://assets.churchofjesuschrist.org/29/17/2917e3839c63c468b40f719f78491fe5db1f023c/christus_jesus_christ_statue.jpeg\" alt=\"Decorative Image\" width=\"640\" height=\"337\"></p>\n<p><img src=\"https://assets.ldscdn.org/db/c0/dbc0a6a182c2963ea3979dcbc45a771be86ccef5/navigation_buttons.png\" alt=\"Decorative Image\" width=\"25\" height=\"25\">&nbsp;<em>Prepare to learn by listening to a <a class=\"inline_disabled\" href=\"https://www.churchofjesuschrist.org/study/manual/hymns\" target=\"_blank\">hymn or song</a>. <img src=\"https://assets.ldscdn.org/9f/76/9f76fb4ae89e96c016abab108e22e9fed5e0a4a3/navigation_buttons.png\" alt=\"Decorative Image\" width=\"25\" height=\"25\"> Create a note in the <a class=\"inline_disabled\" href=\"https://www.churchofjesuschrist.org/notes\" target=\"_blank\">Notes section of Gospel Library</a> to record your thoughts and impressions. Begin with prayer.</em></p>\n<p>Jesus Christ is the only one who makes repentance and forgiveness possible. Without Him, all of us would be eternally subject to the devil. As you read chapter 8, think about the mission of the Savior and the way His life must influence yours. His foreordination, earthly life, atoning sacrifice and Resurrection make hope and change possible for us.</p>\n<p><img style=\"display: block; margin-left: auto; margin-right: auto;\" src=\"https://assets.churchofjesuschrist.org/77/18/77181a6cf64b11eba709eeeeac1e4cdec648d1e6/icon_reading_scriptures.png\" alt=\"Decorative Image\" width=\"100\" height=\"102\"></p>\n<h2 style=\"text-align: center;\">Study</h2>\n<h3>Chapter 8: Our Savior Jesus Christ</h3>\n<p><strong>Focus Question: How can deepening our understanding of Jesus Christ’s atoning sacrifice influence our feelings for Him?</strong></p>\n<div style=\"display: block; position: relative; max-width: 640px;\">\n<div style=\"padding-top: 56.25%;\"><iframe style=\"width: 100%; height: 100%; position: absolute; top: 0px; right: 0px; left: 0px;\" src=\"https://players.brightcove.net/1241706627001/RI18xW3bF_default/index.html?videoId=6193959802001&amp;inpoint=&amp;outpoint=&amp;share=yes\" width=\"300\" height=\"150\" allowfullscreen=\"allowfullscreen\" webkitallowfullscreen=\"webkitallowfullscreen\" mozallowfullscreen=\"mozallowfullscreen\" loading=\"lazy\"></iframe></div>\n</div>\n<p><img src=\"https://assets.ldscdn.org/5c/1d/5c1d3fb6e71cd0b968ea7ac0ffd681144685be54/navigation_buttons.png\" alt=\"Decorative Image\" width=\"25\" height=\"25\"> Study chapter 8, \"Our Savior Jesus Christ,\" looking for scriptures, truths, principles, prophetic quotes, and specific actions that can answer this focus question.</p>\n<p class=\"action\">Select <strong>Take the Quiz</strong>.</p>\n</div>",
+			"due_week": "5",
+			"workflow_state": "published",
+			"canvas_assignment_id": "32726054-881c-f011-998a-0022480a8a37",
+			"submission_type": "Online Quiz"
+		},
+		{
+			"title": "W05 University Mission Feedback ",
+			"canvas_course_id": "7b3477f9-da13-f011-998a-000d3a5a5b92",
+			"points_possible_decimal": 5.0,
+			"description": "<p>The mission of BYU-Idaho and BYU-Pathway Worldwide is to develop disciples of Jesus Christ who are leaders in their homes, the Church, and their communities. To help us better understand how effective this course is in furthering this mission, please take this short, anonymous survey.</p>\n<ul>\n<li>Your honest input will help us improve the program.</li>\n<li>This survey is anonymous and you will receive credit for any response.</li>\n<li>Submit this short anonymous survey.</li>\n</ul>\n<p>&nbsp;</p>",
+			"due_week": "5",
+			"workflow_state": "published",
+			"canvas_assignment_id": "4c8eded5-cc1e-f011-998a-0022480a8a37",
+			"submission_type": "Online Quiz"
+		},
+		{
+			"title": "W06 Assignment: Automated User Interface Testing",
+			"canvas_course_id": "7b3477f9-da13-f011-998a-000d3a5a5b92",
+			"points_possible_decimal": 80.0,
+			"description": "<div class=\"byui oct\">\n    <p><strong>Complete </strong>the <a class=\"inline_disabled\" href=\"https://byui-cse.github.io/cse270-ww-course/week06/prove_automated_ui_testing.html\" target=\"_blank\">W06 Prove: Automated User Interface Testing</a> activity.</p>\n</div>",
+			"due_week": "6",
+			"workflow_state": "published",
+			"canvas_assignment_id": "868eded5-cc1e-f011-998a-0022480a8a37",
+			"submission_type": "Online Upload"
+		},
+		{
+			"title": "W01 Quiz: Syllabus ",
+			"canvas_course_id": "ec483a58-e413-f011-998a-0022480a8a37",
+			"points_possible_decimal": 7.0,
+			"description": "<div class=\"byui writ101\">\n<ul>\n<li><strong>Task:</strong><span>&nbsp;Read the Syllabus and c</span>omplete this quiz<em>.</em></li>\n<li><span><strong>Purpose:</strong>&nbsp;Assess your knowledge of the information found in the syllabus.</span></li>\n</ul>\n<h2>Overview</h2>\n<ol>\n<li class=\"byui\">Review the <a title=\"Syllabus\" href=\"/courses/14276/assignments/syllabus\" data-course-type=\"navigation\">Syllabus</a> to understand the expectations of the course.\n<ul>\n<li>This assignment is an open-note and open-book quiz.</li>\n</ul>\n</li>\n<li class=\"byui\">Take the syllabus quiz.</li>\n</ol>\n</div>",
+			"due_week": "1",
+			"workflow_state": "published",
+			"canvas_assignment_id": "41fb5253-991f-f011-998a-0022480a8a37",
+			"submission_type": "Online Quiz"
+		},
+		{
+			"title": "W03 Draft: Email for Help",
+			"canvas_course_id": "ec483a58-e413-f011-998a-0022480a8a37",
+			"points_possible_decimal": 2.0,
+			"description": "<ul>\n<li>\n<strong>Task:</strong><span>&nbsp;</span>Complete the draft assignment for this week</li>\n<li>\n<strong>Purpose:</strong><span>&nbsp;</span>Demonstrate knowledge of writing professional emails&nbsp;</li>\n</ul>\n<h2><span>Instructions</span></h2>\n<ol style=\"list-style-type: decimal;\">\n<li>\n<span>Submit your draft based on the</span><span>&nbsp;<a class=\"inline_disabled external\" title=\"Link\" href=\"https://books.byui.edu/writing_in_professional_contexts/w03_peer_review\" target=\"_blank\">W03 Draft: Email for Help </a>i</span><span>nstructions from your textbook.&nbsp;</span>\n</li>\n</ol>\n<h3><span>Next Steps</span></h3>\n<ol style=\"list-style-type: decimal;\">\n<li>\n<span><span>Complete&nbsp;<em><strong>one&nbsp;</strong></em>of the following steps to revise your draft:</span></span>\n<ul>\n<li><span>Find a friend or family member who is knowledgeable about English and have them review your draft and give feedback.</span></li>\n<li>Use a tool to check your grammar like Grammarly (<a class=\"external\" href=\"https://www.grammarly.com/grammar-check\" target=\"_blank\"><span>https://www.grammarly.com/grammar-check</span><span class=\"external_link_icon\" role=\"presentation\"><span class=\"screenreader-only\">Links to an external site.</span></span></a>) and revise based on the feedback.</li>\n<li>Post your assignment on your WhatsApp group and receive feedback from your classmates.</li>\n</ul>\n</li>\n<li><span>At the end of the week, submit your revised draft in<a title=\"W03 Final Submission: Email for Help\" href=\"/courses/14276/assignments/222791\" target=\"_blank\" data-course-type=\"assignments\" data-published=\"true\" data-api-endpoint=\"https://byupw.instructure.com/api/v1/courses/379/assignments/2690\" data-api-returntype=\"Assignment\"> W03 Final Submission: Email for Help</a>.</span></li>\n</ol>\n<p>&nbsp;</p>\n<p><span>This assignment is evaluated using a rubric, take a look at the </span><a class=\"waffle-rich-text-link\" href=\"https://docs.google.com/document/d/e/2PACX-1vRhaaEFgxsEsER149MRbUOa7diQxTDp2D8Di8LHPvZJ3nD9SphW0wK4qHH8ttDKi2Xntj6rhkHp5Dwj/pub\">Rubric Basics</a><span> for more information. Please refer to the rubric before submitting your work.</span></p>",
+			"due_week": "3",
+			"workflow_state": "published",
+			"canvas_assignment_id": "d2fb5253-991f-f011-998a-0022480a8a37",
+			"submission_type": "Online Upload"
+		},
+		{
+			"title": "W05 Activity: Security Analysis",
+			"canvas_course_id": "7b3477f9-da13-f011-998a-000d3a5a5b92",
+			"points_possible_decimal": 50.0,
+			"description": "<div class=\"byui oct\">\n<h2><strong>Instructions </strong></h2>\n<ul>\n<li>Prepare to take the quiz by completing the steps in the <a class=\"inline_disabled\" href=\"https://byui-cse.github.io/cse270-ww-course/week05/activity_security_analysis.html\" target=\"_blank\">W05 Activity: Security Analysis</a> activity.</li>\n<li>After preparing your test system answer the questions in the quiz.</li>\n</ul>\n<p><strong>Conditions:</strong></p>\n<ul>\n<li>You will need to use your system under test to complete the quiz.</li>\n<li>You may use the course materials and your notes while taking the quiz.</li>\n</ul>\n</div>",
+			"due_week": "5",
+			"workflow_state": "published",
+			"canvas_assignment_id": "f40317d2-cc1e-f011-998a-0022480c0027",
+			"submission_type": "Online Quiz"
+		},
+		{
+			"title": "W05 Activity: Conducting an Accessibility Test",
+			"canvas_course_id": "7b3477f9-da13-f011-998a-000d3a5a5b92",
+			"points_possible_decimal": 32.0,
+			"description": "<div class=\"byui oct\">\n<ul>\n<li>Complete the <a class=\"inline_disabled\" href=\"https://byui-cse.github.io/cse270-ww-course/week05/activity_accessibility_test.html\" target=\"_blank\">W05 Activity: Conducting an Accessibility Test</a> activity.</li>\n<li>After running the tool, answer the questions in the quiz.</li>\n</ul>\n<h2><strong>Conditions:</strong></h2>\n<ul>\n<li>Use the results of the testing tool to complete the quiz.</li>\n<li>You may use the course materials and your notes while taking the quiz.</li>\n</ul>\n</div>",
+			"due_week": "5",
+			"workflow_state": "published",
+			"canvas_assignment_id": "350417d2-cc1e-f011-998a-0022480c0027",
+			"submission_type": "Online Quiz"
+		},
+		{
+			"title": "W04 Activity: Regression and Integration Tests",
+			"canvas_course_id": "7b3477f9-da13-f011-998a-000d3a5a5b92",
+			"points_possible_decimal": 100.0,
+			"description": "<div class=\"byui oct\">\n<p><strong>Complete </strong>the <a class=\"inline_disabled\" href=\"https://byui-cse.github.io/cse270-ww-course/week04/activity_regression_and_integration.html\" target=\"_blank\">W04 Activity: Regression and Integration Tests</a> activity.</p>\n</div>",
+			"due_week": "4",
+			"workflow_state": "published",
+			"canvas_assignment_id": "a60417d2-cc1e-f011-998a-0022480c0027",
+			"submission_type": "Online Upload"
+		},
+		{
+			"title": "W02 Activity: Test Case Generation",
+			"canvas_course_id": "7b3477f9-da13-f011-998a-000d3a5a5b92",
+			"points_possible_decimal": 100.0,
+			"description": "<div class=\"byui oct\">\n<ol style=\"list-style-type: decimal;\">\n<li><strong>Complete </strong><a class=\"inline_disabled\" title=\"Link\" href=\"https://byui-cse.github.io/cse270-ww-course/week02/activity_test_case_generation.html\" target=\"_blank\">W02 Activity: Test Case Generation</a>.</li>\n<li><strong>Submit </strong>your report document.</li>\n</ol>\n</div>",
+			"due_week": "2",
+			"workflow_state": "published",
+			"canvas_assignment_id": "dd0417d2-cc1e-f011-998a-0022480c0027",
+			"submission_type": "Online Upload"
+		},
+		{
+			"title": "W02 Final Submission: Professional Statement",
+			"canvas_course_id": "ec483a58-e413-f011-998a-0022480a8a37",
+			"points_possible_decimal": 12.0,
+			"description": "<div class=\"byui writ101\">\n<ul>\n<li><span><strong>Task:</strong>&nbsp;Submit a revised version of your draft for this week</span></li>\n<li><span><strong>Purpose:</strong>&nbsp;Gain a better understanding of the writing process</span></li>\n</ul>\n<h2><span>Instructions</span></h2>\n<p><span>Submit your final submission based on the</span><span> <a class=\"inline_disabled\" title=\"Link\" href=\"https://books.byui.edu/writing_in_professional_contexts/w02_peer_review\" target=\"_blank\">W02 Draft: Professional Statement</a></span><span>&nbsp;instructions from your textbook.</span></p>\n<hr>\n<p>This assignment is evaluated using a rubric, take a look at the <a class=\"inline_disabled\" href=\"https://docs.google.com/document/d/e/2PACX-1vRhaaEFgxsEsER149MRbUOa7diQxTDp2D8Di8LHPvZJ3nD9SphW0wK4qHH8ttDKi2Xntj6rhkHp5Dwj/pub\" target=\"_blank\">Rubric Basics</a><span> for more information. Please refer to the rubric before submitting your work.</span></p>\n</div>",
+			"due_week": "2",
+			"workflow_state": "published",
+			"canvas_assignment_id": "3ab2df53-991f-f011-998a-0022480c0027",
+			"submission_type": "Online Upload"
+		},
+		{
+			"title": "W02 Study",
+			"canvas_course_id": "cc611f1d-e313-f011-998a-0022480a8a37",
+			"points_possible_decimal": 1.0,
+			"description": "<div class=\"sem2024\">\n<p><img src=\"https://assets.churchofjesuschrist.org/79/34/79346f551acbcb24169027a91418604d13cae350/young_man.jpeg\" alt=\"Decorative Image\" width=\"640\" height=\"337\"></p>\n<p><img src=\"https://assets.ldscdn.org/db/c0/dbc0a6a182c2963ea3979dcbc45a771be86ccef5/navigation_buttons.png\" alt=\"Decorative Image\" width=\"25\" height=\"25\">&nbsp;<em>Prepare to learn by listening to a <a class=\"inline_disabled\" href=\"https://www.churchofjesuschrist.org/study/manual/hymns\" target=\"_blank\">hymn or song</a>. <img src=\"https://assets.ldscdn.org/9f/76/9f76fb4ae89e96c016abab108e22e9fed5e0a4a3/navigation_buttons.png\" alt=\"Decorative Image\" width=\"25\" height=\"25\"> Create a note in the <a class=\"inline_disabled\" href=\"https://www.churchofjesuschrist.org/notes\" target=\"_blank\">Notes section of Gospel Library</a> to record your thoughts and impressions. Begin with prayer.</em></p>\n<p>Repentance is something we all must experience if we wish to grow and progress. In the readings for this week, Elder Andersen presents several short stories from real people experiencing repentance and forgiveness. As you read, look for truths in each story. This is a great way to see real world examples of gospel principles. You will also read about how to combat the world's views and attitudes on repentance. It might be helpful for you to think of examples of worldly viewpoints and attitudes you have noticed.</p>\n<p><img style=\"display: block; margin-left: auto; margin-right: auto;\" src=\"https://assets.churchofjesuschrist.org/77/18/77181a6cf64b11eba709eeeeac1e4cdec648d1e6/icon_reading_scriptures.png\" alt=\"Decorative Image\" width=\"100\" height=\"102\"></p>\n<h2 style=\"text-align: center;\">Study</h2>\n<h3>Chapter 2: Experiences to Strengthen our Righteous Desires</h3>\n<p><strong>Focus Question: How has repentance blessed your life or the life of someone you know?<br></strong></p>\n<div class=\"accordionVideo\" style=\"display: block; position: relative; max-width: 640px;\">\n<div style=\"padding-top: 56.25%;\"><iframe style=\"width: 100%; height: 100%; position: absolute; top: 0px; right: 0px; left: 0px;\" src=\"https://players.brightcove.net/1241706627001/RI18xW3bF_default/index.html?videoId=6186976988001&amp;inpoint=&amp;outpoint=&amp;share=yes\" width=\"300\" height=\"150\" allowfullscreen=\"allowfullscreen\" webkitallowfullscreen=\"webkitallowfullscreen\" mozallowfullscreen=\"mozallowfullscreen\" loading=\"lazy\"></iframe></div>\n</div>\n<p><img src=\"https://assets.ldscdn.org/5c/1d/5c1d3fb6e71cd0b968ea7ac0ffd681144685be54/navigation_buttons.png\" alt=\"Decorative Image\" width=\"25\" height=\"25\"> Study Chapter 2, looking for scriptures, truths, principles, prophetic quotes, and specific actions that can answer this focus question.&nbsp;</p>\n<h3>Chapter 3: Repentance: An Idea Now Out of Style</h3>\n<p><strong>Focus Question: What might you say in response to a friend who expressed negative feelings about repentance?<br></strong></p>\n<div class=\"accordionVideo\" style=\"display: block; position: relative; max-width: 640px;\">\n<div style=\"padding-top: 56.25%;\"><iframe style=\"width: 100%; height: 100%; position: absolute; top: 0px; right: 0px; left: 0px;\" src=\"https://players.brightcove.net/1241706627001/RI18xW3bF_default/index.html?videoId=1412342233001&amp;inpoint=&amp;outpoint=&amp;share=yes\" width=\"300\" height=\"150\" allowfullscreen=\"allowfullscreen\" webkitallowfullscreen=\"webkitallowfullscreen\" mozallowfullscreen=\"mozallowfullscreen\" loading=\"lazy\"></iframe></div>\n</div>\n<p><img src=\"https://assets.ldscdn.org/5c/1d/5c1d3fb6e71cd0b968ea7ac0ffd681144685be54/navigation_buttons.png\" alt=\"Decorative Image\" width=\"25\" height=\"25\"> Study Chapter 3, looking for scriptures, truths, principles, prophetic quotes, and specific actions that can answer this focus question.</p>\n<p class=\"action\">Select <strong>Take the Quiz</strong>.</p>\n</div>",
+			"due_week": "2",
+			"workflow_state": "published",
+			"canvas_assignment_id": "6115fe54-881c-f011-998a-0022480c355e",
+			"submission_type": "Online Quiz"
+		},
+		{
+			"title": "W03 Study",
+			"canvas_course_id": "cc611f1d-e313-f011-998a-0022480a8a37",
+			"points_possible_decimal": 1.0,
+			"description": "<div class=\"sem2024\">\n<p><img src=\"https://assets.churchofjesuschrist.org/70/25/7025cd6956998d8e0d80df8c4c37750511a88b4a/burying_swords.jpeg\" alt=\"Decorative Image\" width=\"640\" height=\"337\"></p>\n<p><img src=\"https://assets.ldscdn.org/db/c0/dbc0a6a182c2963ea3979dcbc45a771be86ccef5/navigation_buttons.png\" alt=\"Decorative Image\" width=\"25\" height=\"25\">&nbsp;<em>Prepare to learn by listening to a <a class=\"inline_disabled\" href=\"https://www.churchofjesuschrist.org/study/manual/hymns\" target=\"_blank\">hymn or song</a>. <img src=\"https://assets.ldscdn.org/9f/76/9f76fb4ae89e96c016abab108e22e9fed5e0a4a3/navigation_buttons.png\" alt=\"Decorative Image\" width=\"25\" height=\"25\"> Create a note in the <a class=\"inline_disabled\" href=\"https://www.churchofjesuschrist.org/notes\" target=\"_blank\">Notes section of Gospel Library</a> to record your thoughts and impressions. Begin with prayer.</em></p>\n<p>From the scriptures, we learn that no matter what region, culture, or time period we belong to, every person needs repentance and forgiveness. The readings for this week highlight the repentance story of the Anti-Nephi-Lehies, or People of Ammon. As you read chapter 4, consider the faith and commitment they needed to abandon their sins. In chapter 5, you will learn about why we must \"awaken\" to the Lord and realize our need for Him in our lives.</p>\n<p><img style=\"display: block; margin-left: auto; margin-right: auto;\" src=\"https://assets.churchofjesuschrist.org/77/18/77181a6cf64b11eba709eeeeac1e4cdec648d1e6/icon_reading_scriptures.png\" alt=\"Decorative Image\" width=\"100\" height=\"102\"></p>\n<h2 style=\"text-align: center;\">Study</h2>\n<h3>Chapter 4: A Powerful Scriptural Example</h3>\n<p><strong>Focus Question: What did you learn from chapter 4 about repentance from the example of the people of Ammon burying their weapons? (<a class=\"inline_disabled\" href=\"https://www.churchofjesuschrist.org/study/scriptures/bofm/alma/24?lang=eng&amp;id=p7-p27#p7\" target=\"_blank\">Alma 24:7–27</a>)</strong></p>\n<div style=\"display: block; position: relative; max-width: 640px;\">\n<div class=\"accordionVideo\" style=\"padding-top: 56.25%;\"><iframe style=\"width: 100%; height: 100%; position: absolute; top: 0px; right: 0px; left: 0px;\" src=\"https://players.brightcove.net/1241706627001/RI18xW3bF_default/index.html?videoId=6190016696001&amp;inpoint=&amp;outpoint=&amp;share=yes\" width=\"300\" height=\"150\" allowfullscreen=\"allowfullscreen\" webkitallowfullscreen=\"webkitallowfullscreen\" mozallowfullscreen=\"mozallowfullscreen\" loading=\"lazy\"></iframe></div>\n</div>\n<p><img src=\"https://assets.ldscdn.org/5c/1d/5c1d3fb6e71cd0b968ea7ac0ffd681144685be54/navigation_buttons.png\" alt=\"Decorative Image\" width=\"25\" height=\"25\"> Study chapter 4, \"A Powerful Scriptural Example\" looking for scriptures, truths, principles, prophetic quotes, and specific actions that can answer this focus question.&nbsp;</p>\n<h3>Chapter 5: Awakening Unto God</h3>\n<p><strong>Focus Question: How have you experienced an awakening to God in your own life?<br></strong></p>\n<div style=\"display: block; position: relative; max-width: 640px;\">\n<div class=\"accordionVideo\" style=\"padding-top: 56.25%;\"><iframe style=\"width: 100%; height: 100%; position: absolute; top: 0px; right: 0px; left: 0px;\" src=\"https://players.brightcove.net/1241706627001/RI18xW3bF_default/index.html?videoId=6190015938001&amp;inpoint=&amp;outpoint=&amp;share=yes\" width=\"300\" height=\"150\" allowfullscreen=\"allowfullscreen\" webkitallowfullscreen=\"webkitallowfullscreen\" mozallowfullscreen=\"mozallowfullscreen\" loading=\"lazy\"></iframe></div>\n</div>\n<p><img src=\"https://assets.ldscdn.org/5c/1d/5c1d3fb6e71cd0b968ea7ac0ffd681144685be54/navigation_buttons.png\" alt=\"Decorative Image\" width=\"25\" height=\"25\"> Study chapter 5, looking for scriptures, truths, principles, prophetic quotes, and specific actions that can answer this focus question.</p>\n<p class=\"action\">Select <strong>Take the Quiz</strong>.</p>\n</div>",
+			"due_week": "3",
+			"workflow_state": "published",
+			"canvas_assignment_id": "2118fe54-881c-f011-998a-0022480c355e",
+			"submission_type": "Online Quiz"
+		},
+		{
+			"title": "W02 Gathering",
+			"canvas_course_id": "cc611f1d-e313-f011-998a-0022480a8a37",
+			"points_possible_decimal": 1.0,
+			"description": "<div class=\"sem2024\">\n<p><img src=\"https://assets.churchofjesuschrist.org/30/4e/304e7e67b7ea0ded95c53d7860d4064b921cc36f/first_presidency_general_conference.jpeg\" alt=\"Decorative Image\" width=\"640\" height=\"336\"></p>\n<p><em>“The Lord wants all of us—not just His prophets—to have the power to speak His word. He wants that for all of us, including for the people you teach (see <a class=\"inline_disabled\" href=\"https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/1.20-21#p20\" target=\"_blank\">Doctrine and Covenants 1:20–21</a>)” (</em>Teaching in the Savior’s Way<em>, <a class=\"inline_disabled\" href=\"https://www.churchofjesuschrist.org/study/manual/teaching-in-the-saviors-way-2022/07-part-2/11-invite-diligent-learning.19#19\">26</a>).</em></p>\n<p><img style=\"display: block; margin-left: auto; margin-right: auto;\" src=\"https://assets.ldscdn.org/b3/31/b3313fcb3a4a818db922f4abbb6a53944dee3c3c/icons_icon.png\" alt=\"Decorative Image\" width=\"100\" height=\"100\"></p>\n<h2 style=\"text-align: center;\">Class Gathering</h2>\n<p>Complete this quiz to report your attendance at this week's class gathering.</p>\n<p class=\"action\">Select <strong>Take the Quiz</strong>.</p>\n</div>",
+			"due_week": "2",
+			"workflow_state": "published",
+			"canvas_assignment_id": "6518fe54-881c-f011-998a-0022480c355e",
+			"submission_type": "Online Quiz"
+		},
+		{
+			"title": "W06 Learning Activity: Test Automation ",
+			"canvas_course_id": "7b3477f9-da13-f011-998a-000d3a5a5b92",
+			"points_possible_decimal": 20.0,
+			"description": "<div class=\"byui oct\">\n<ul>\n<li><strong>Purpose:</strong>&nbsp;Learn about Testing Careers</li>\n<li><strong>Task:</strong>\n<ul>\n<li>Read Unit 6: Automation Engineering (all sections) in&nbsp;<em>Introduction to Software Testing: A Practical Guide.</em>\n<ul>\n<li><a class=\"inline_disabled\" href=\"https://byui-cse.github.io/cse270-course-content/book/unit_6.1.html\" target=\"_blank\">6.1 Introduction to Automation Engineering</a></li>\n<li><a class=\"inline_disabled\" href=\"https://byui-cse.github.io/cse270-course-content/book/unit_6.2.html\" target=\"_blank\">6.2 Automated Unit Testing</a></li>\n<li><a class=\"inline_disabled\" href=\"https://byui-cse.github.io/cse270-course-content/book/unit_6.3.html\" target=\"_blank\">6.3 Automated Integration Testing</a></li>\n<li><a class=\"inline_disabled\" href=\"https://byui-cse.github.io/cse270-course-content/book/unit_6.4.html\" target=\"_blank\">6.4 Automated End-To-End Testing of User Interfaces</a></li>\n<li><a class=\"inline_disabled\" href=\"https://byui-cse.github.io/cse270-course-content/book/unit_6.5.html\" target=\"_blank\">6.5 Continuous Integration, Continuous Delivery (CI/CD) and Test Automation</a></li>\n<li><a class=\"inline_disabled\" href=\"https://byui-cse.github.io/cse270-course-content/book/unit_6.6.html\" target=\"_blank\">6.6 Using AI to Create Automated Tests</a></li>\n</ul>\n</li>\n<li>Take the quiz after you complete the reading.</li>\n</ul>\n</li>\n</ul>\n<ul>\n<li><strong>Conditions:</strong>&nbsp;You may use the course materials and your notes while taking the quiz.</li>\n</ul>\n</div>",
+			"due_week": "6",
+			"workflow_state": "published",
+			"canvas_assignment_id": "9b3f61d3-cc1e-f011-998a-0022480c355e",
+			"submission_type": "Online Quiz"
+		},
+		{
+			"title": "W05 Learning Activity: Non-functional Testing",
+			"canvas_course_id": "7b3477f9-da13-f011-998a-000d3a5a5b92",
+			"points_possible_decimal": 20.0,
+			"description": "<div class=\"byui oct\">\n<ul>\n<li><strong>Purpose:</strong> Learn about non-functional testing types.</li>\n<li><strong>Task:</strong>\n<ul>\n<li>Read Unit 5 (all sections):&nbsp;<strong>Non-Functional Testing</strong>&nbsp;in<em>&nbsp;Introduction to Software Testing - A Practical Guide</em>\n<ul>\n<li><a class=\"inline_disabled external\" title=\"Link\" href=\"https://byui-cse.github.io/cse270-course-content/book/unit_5.1.html\" target=\"_blank\">5.1Non-Functional Testing Overview</a></li>\n<li><a class=\"inline_disabled\" title=\"Link\" href=\"https://byui-cse.github.io/cse270-course-content/book/unit_5.2.html\" target=\"_blank\">5.2 Usability Testing</a></li>\n<li><a class=\"inline_disabled\" title=\"Link\" href=\"https://byui-cse.github.io/cse270-course-content/book/unit_5.3.html\" target=\"_blank\">5.3 Accessibility and Compliance Testing</a></li>\n<li><a class=\"inline_disabled\" title=\"Link\" href=\"https://byui-cse.github.io/cse270-course-content/book/unit_5.4.html\" target=\"_blank\">5.4 Performance Testing</a></li>\n<li><a href=\"https://byui-cse.github.io/cse270-course-content/book/unit_5.5.html\" target=\"_blank\">5.5 Reliability Testing</a>&nbsp;</li>\n<li><a href=\"https://byui-cse.github.io/cse270-course-content/book/unit_5.6.html\" target=\"_blank\">5.6 Security Testing</a>&nbsp;</li>\n<li><a href=\"https://byui-cse.github.io/cse270-course-content/book/unit_5.7.html\" target=\"_blank\">5.7 Risk Management</a>&nbsp;</li>\n</ul>\n</li>\n<li>When you have completed the reading, take the quiz.</li>\n</ul>\n</li>\n</ul>\n<ul>\n<li><strong>Conditions:</strong>&nbsp;You may use the course materials and your notes while taking the quiz.</li>\n</ul>\n</div>",
+			"due_week": "5",
+			"workflow_state": "published",
+			"canvas_assignment_id": "d33f61d3-cc1e-f011-998a-0022480c355e",
+			"submission_type": "Online Quiz"
+		},
+		{
+			"title": "W06 Activity: Setting up a CI/CD Pipeline with GitHub Actions ",
+			"canvas_course_id": "7b3477f9-da13-f011-998a-000d3a5a5b92",
+			"points_possible_decimal": 30.0,
+			"description": "<div class=\"byui oct\">\n    <ul>\n        <li><strong>Purpose:</strong><span> Create an automated CI/CD pipeline for testing.</span></li>\n        <li><strong>Task:</strong>\n            <ul>\n                <li>Complete the <a class=\"inline_disabled\" href=\"https://byui-cse.github.io/cse270-ww-course/week06/activity_cicd_pipeline.html\" target=\"_blank\">W06 Activity: Setting up a CI/CD Pipeline with GitHub Actions</a> activity.</li>\n                <li>Take the quiz after you complete the activity.</li>\n            </ul>\n        </li>\n    </ul>\n    <ul>\n        <li><strong>Conditions:</strong>&nbsp;You may use the course materials and your notes while taking the quiz.</li>\n    </ul>\n</div>\n<p>&nbsp;</p>",
+			"due_week": "6",
+			"workflow_state": "published",
+			"canvas_assignment_id": "444061d3-cc1e-f011-998a-0022480c355e",
+			"submission_type": "Online Quiz"
+		},
+		{
+			"title": "W07 Learning Activity: Testing Careers",
+			"canvas_course_id": "7b3477f9-da13-f011-998a-000d3a5a5b92",
+			"points_possible_decimal": 20.0,
+			"description": "<div class=\"byui oct\">\n<ul>\n<li><strong>Purpose:</strong> Learn about Testing Careers</li>\n<li><strong>Task:</strong>\n<ul>\n<li>Read Unit 7: Testing Careers (all sections) in&nbsp;<em>Introduction to Software Testing: A Practical Guide.</em>\n<ul>\n<li><a href=\"https://byui-cse.github.io/cse270-course-content/book/unit_7.1.html\">7.1 Jobs in Software Testing</a></li>\n<li><a href=\"https://byui-cse.github.io/cse270-course-content/book/unit_7.2.html\">7.2 Software Testing Perceptions and Conclusion</a></li>\n</ul>\n</li>\n<li>Take the quiz after you complete the reading.</li>\n</ul>\n</li>\n</ul>\n<ul>\n<li><strong>Conditions:</strong>&nbsp;You may use the course materials and your notes while taking the quiz.</li>\n</ul>\n</div>",
+			"due_week": "7",
+			"workflow_state": "published",
+			"canvas_assignment_id": "7d4061d3-cc1e-f011-998a-0022480c355e",
+			"submission_type": "Online Quiz"
+		},
+		{
+			"title": "W06 Assignment: Unit Testing Techniques + Coverage Tools",
+			"canvas_course_id": "7b3477f9-da13-f011-998a-000d3a5a5b92",
+			"points_possible_decimal": 80.0,
+			"description": "<div class=\"byui oct\">\n<p><strong>Complete </strong>the <a class=\"inline_disabled\" href=\"https://byui-cse.github.io/cse270-ww-course/week06/prove_unit_test_and_coverage.html\" target=\"_blank\">W06 Prove: Unit Testing Techniques + Coverage Tools</a> assignment.</p>\n</div>",
+			"due_week": "6",
+			"workflow_state": "published",
+			"canvas_assignment_id": "c04061d3-cc1e-f011-998a-0022480c355e",
+			"submission_type": "Online Upload"
+		},
+		{
+			"title": "W07 Invitation Reflection",
+			"canvas_course_id": "ec483a58-e413-f011-998a-0022480a8a37",
+			"points_possible_decimal": 12.0,
+			"description": "<ul>\n<li>\n<strong>Task:</strong><span>&nbsp;</span><span>Complete the reflection assignment</span>\n</li>\n<li>\n<strong>Purpose:</strong><span>&nbsp;</span>Practice reflective writing</li>\n</ul>\n<h2>Instructions</h2>\n<p>Follow the<span>&nbsp;</span><span>instructions in the <a class=\"inline_disabled\" href=\"https://books.byui.edu/writing_in_professional_contexts/w07_peer_review\" target=\"_blank\">W07 Invitation Reflection</a> for your textbook </span>to complete your assignment.</p>\n<p>Submit your assignment here.</p>\n<hr>\n<p>This assignment is evaluated using a rubric, take a look at the <a class=\"inline_disabled\" href=\"https://docs.google.com/document/d/e/2PACX-1vRhaaEFgxsEsER149MRbUOa7diQxTDp2D8Di8LHPvZJ3nD9SphW0wK4qHH8ttDKi2Xntj6rhkHp5Dwj/pub\" target=\"_blank\">Rubric Basics</a><span> for more information. Please refer to the rubric before submitting your work.</span></p>",
+			"due_week": "7",
+			"workflow_state": "published",
+			"canvas_assignment_id": "ca4b5452-991f-f011-998a-0022480c355e",
+			"submission_type": "Online Upload"
+		},
+		{
+			"title": "W04 Learning Activity: Testing the Full System",
+			"canvas_course_id": "7b3477f9-da13-f011-998a-000d3a5a5b92",
+			"points_possible_decimal": 20.0,
+			"description": "<div class=\"byui oct\">\n<ul>\n<li><strong>Purpose:</strong>&nbsp;Learn about full system testing.</li>\n<li><strong>Task:</strong>\n<ul>\n<li>Read Unit 4: Testing the Full System (all sections) in&nbsp;<em>Introduction to Software Testing: A Practical Guide.</em>\n<ul>\n<li><a class=\"inline_disabled external\" title=\"Link\" href=\"https://byui-cse.github.io/cse270-course-content/book/unit_4.1.html\" target=\"_blank\">4.1 System Testing and User Acceptance Testing</a></li>\n<li><a class=\"inline_disabled\" title=\"Link\" href=\"https://byui-cse.github.io/cse270-course-content/book/unit_4.2.html\" target=\"_blank\">4.2 Requirements Traceability Matrix</a></li>\n<li><a class=\"inline_disabled\" title=\"Link\" href=\"https://byui-cse.github.io/cse270-course-content/book/unit_4.3.html\" target=\"_blank\">4.3 Integration Testing</a></li>\n<li><a class=\"inline_disabled\" title=\"Link\" href=\"https://byui-cse.github.io/cse270-course-content/book/unit_4.4.html\" target=\"_blank\">4.4 Regression Testing</a></li>\n</ul>\n</li>\n<li>Take the quiz after you complete the reading.</li>\n</ul>\n</li>\n</ul>\n<ul>\n<li><strong>Conditions:</strong>&nbsp;You may use the course materials and your notes while taking the quiz.</li>\n</ul>\n</div>",
+			"due_week": "4",
+			"workflow_state": "published",
+			"canvas_assignment_id": "50ca9cd1-cc1e-f011-9989-6045bd014392",
+			"submission_type": "Online Quiz"
+		},
+		{
+			"title": "W03 Student Feedback to Instructor",
+			"canvas_course_id": "ec483a58-e413-f011-998a-0022480a8a37",
+			"points_possible_decimal": 1.0,
+			"description": "<p>Select the button below to launch the survey in a new tab. If you encounter an error while loading the survey, try opening this assignment in an incognito window, clearing your browser history and cookies, or doing this assignment in a different browser.</p>\n<p>If you are trying to access this assignment through the Canvas mobile app, you will need to switch to using a mobile or desktop browser to take the survey.</p>",
+			"due_week": "3",
+			"workflow_state": "published",
+			"canvas_assignment_id": "365b6254-991f-f011-9989-6045bd014392",
+			"submission_type": "External Tool"
+		},
+		{
+			"title": "W04 Reflect",
+			"canvas_course_id": "cc611f1d-e313-f011-998a-0022480a8a37",
+			"points_possible_decimal": 1.0,
+			"description": "<div class=\"sem2024\">\n<p><img src=\"https://assets.churchofjesuschrist.org/04/51/04513b2f396bc50081a75a42a806cd0b11b8a063/girl_typing_on_laptop_computer.jpeg\" alt=\"Decorative Image\" width=\"640\" height=\"425\"></p>\n<p><em>“By pondering, we give the Spirit an opportunity to impress and direct. Pondering is a powerful link between the heart and the mind. As we read the scriptures, our hearts and minds are touched. If we use the gift to ponder, we can take these eternal truths and realize how we can incorporate them into our daily actions” (Marvin J. Ashton, “<a class=\"inline_disabled\" href=\"https://www.churchofjesuschrist.org/study/general-conference/1987/10/there-are-many-gifts?lang=eng&amp;id=p13#p13\" target=\"_blank\">There Are Many Gifts</a>,” Ensign, Nov. 1987, 20).&nbsp;</em></p>\n<p style=\"text-align: center;\"><img src=\"https://assets.ldscdn.org/4c/a2/4ca2aa941d855876f827785526a754cda70617d2/symbols_graphic_thinking.png\" alt=\"Decorative Image\" width=\"100\" height=\"100\"></p>\n<h2 style=\"text-align: center;\">Reflect</h2>\n<p>Using your notes from this week, <strong>choose one</strong> of the following prompts and write down your thoughts:</p>\n<ul>\n<li>“Repentance is not our backup plan; it is the only plan” (Paragraph 1 of the section “Repentance Is Necessary for All”). Explain what that phrase means for your life.&nbsp;</li>\n<li>Explain the difference between attempting to repent of a sin and repenting of sinning. What did chapter 7 help you understand?&nbsp;</li>\n<li>Share how the Savior can help you turn your whole soul to God.&nbsp;</li>\n</ul>\n<p class=\"action\">Choose a submission type and select <strong>Submit Assignment</strong>.</p>\n</div>",
+			"due_week": "4",
+			"workflow_state": "published",
+			"canvas_assignment_id": "c0b2cb52-881c-f011-998a-6045bd014a8b",
+			"submission_type": "Media Recording; Online Text Entry; Online Upload; Online URL"
+		},
+		{
+			"title": "W03 Gathering",
+			"canvas_course_id": "cc611f1d-e313-f011-998a-0022480a8a37",
+			"points_possible_decimal": 1.0,
+			"description": "<div class=\"sem2024\">\n<p><img src=\"https://assets.churchofjesuschrist.org/1c/fd/1cfd6ea19f893cd45cba8c29564cbce3057954b6/russell_m_nelson.jpeg\" alt=\"Decorative Image\" width=\"640\" height=\"336\"></p>\n<p><em>“The Lord wants all of us—not just His prophets—to have the power to speak His word. He wants that for all of us, including for the people you teach (see <a class=\"inline_disabled\" href=\"https://www.churchofjesuschrist.org/study/scriptures/dc-testament/dc/1.20-21#p20\" target=\"_blank\">Doctrine and Covenants 1:20–21</a>)” (</em>Teaching in the Savior’s Way<em>, <a class=\"inline_disabled\" href=\"https://www.churchofjesuschrist.org/study/manual/teaching-in-the-saviors-way-2022/07-part-2/11-invite-diligent-learning.19#19\" target=\"_blank\">26</a>).</em></p>\n<p style=\"text-align: center;\"><img src=\"https://assets.ldscdn.org/b3/31/b3313fcb3a4a818db922f4abbb6a53944dee3c3c/icons_icon.png\" alt=\"Decorative Image\" width=\"100\" height=\"100\"></p>\n<h2 style=\"text-align: center;\">Class Gathering</h2>\n<p>Complete this quiz to report your attendance at this week's class gathering.</p>\n<p class=\"action\">Select <strong>Take the Quiz</strong>.</p>\n</div>",
+			"due_week": "3",
+			"workflow_state": "published",
+			"canvas_assignment_id": "fab2cb52-881c-f011-998a-6045bd014a8b",
+			"submission_type": "Online Quiz"
+		},
+		{
+			"title": "W03 Assignment: Test Cases Execution",
+			"canvas_course_id": "7b3477f9-da13-f011-998a-000d3a5a5b92",
+			"points_possible_decimal": 92.0,
+			"description": "<div class=\"byui oct\">\n<p><strong>Complete </strong><a class=\"inline_disabled\" title=\"Link\" href=\"https://byui-cse.github.io/cse270-ww-course/week03/assignment_test_cases_execution.html\" target=\"_blank\">W03 Assignment: Test Cases Execution</a>.</p>\n</div>",
+			"due_week": "3",
+			"workflow_state": "published",
+			"canvas_assignment_id": "25a423d2-cc1e-f011-998a-6045bd014a8b",
+			"submission_type": "Online Upload"
+		},
+		{
+			"title": "W07 Final Exam ",
+			"canvas_course_id": "7b3477f9-da13-f011-998a-000d3a5a5b92",
+			"points_possible_decimal": 200.0,
+			"description": "<div class=\"byui oct\">\n<ul>\n<li><strong>Purpose:</strong> Check your understanding of Software Testing. This final exam is taken from the content we have covered all semester long. It is meant to be comprehensive, meaning there will be questions from each week's material to consider.&nbsp;</li>\n</ul>\n<ul>\n<li><strong>Conditions:</strong> The exam is open-note, meaning you can use the slides and other resources provided by the instructor this semester.</li>\n</ul>\n</div>",
+			"due_week": "7",
+			"workflow_state": "published",
+			"canvas_assignment_id": "5da423d2-cc1e-f011-998a-6045bd014a8b",
+			"submission_type": "Online Quiz"
+		},
+		{
+			"title": "W07 End-of-Course Evaluation",
+			"canvas_course_id": "ec483a58-e413-f011-998a-0022480a8a37",
+			"points_possible_decimal": 1.0,
+			"description": "<p>Click the button below to launch the survey in a new tab. If you encounter an error while loading the survey, try opening this assignment in an incognito window, clearing&nbsp; your browser history and cookies, or doing this assignment in a different browser.</p>\n<p>If you are trying to access this assignment through the Canvas mobile app, you will need to switch to using a mobile or desktop browser to take the survey.</p>",
+			"due_week": "7",
+			"workflow_state": "published",
+			"canvas_assignment_id": "d6fa5253-991f-f011-998a-6045bd014a8b",
+			"submission_type": "External Tool"
+		},
+		{
+			"title": "W03 Study & Quiz",
+			"canvas_course_id": "ec483a58-e413-f011-998a-0022480a8a37",
+			"points_possible_decimal": 20.0,
+			"description": "<div class=\"byui writ101\">\n<ul>\n<li><strong>Task:</strong><span>&nbsp;</span>Study the chapter and complete the writing journal and this quiz</li>\n<li><strong>Purpose:</strong><span>&nbsp;</span>Assess your knowledge of the chapter</li>\n</ul>\n<h2>Conditions</h2>\n<ol>\n<li>Read the<span> <a class=\"inline_disabled\" title=\"Link\" href=\"https://books.byui.edu/writing_in_professional_contexts/w03\" target=\"_blank\">Week 3 Chapter.</a></span></li>\n<li>Complete the<span>&nbsp;</span><a class=\"inline_disabled\" href=\"https://books.byui.edu/writing_in_professional_contexts/w03_reading_journal\" target=\"_blank\"><span>W03 Reading Journal.</span></a></li>\n<li>Take the quiz.</li>\n</ol>\n<ul>\n<li style=\"list-style-type: none;\">\n<ul>\n<li><span>You have only two attempts.</span></li>\n<li><span>You may use your textbook.</span></li>\n</ul>\n</li>\n</ul>\n</div>",
+			"due_week": "3",
+			"workflow_state": "published",
+			"canvas_assignment_id": "0ffb5253-991f-f011-998a-6045bd014a8b",
+			"submission_type": "Online Quiz"
+		},
+		{
+			"title": "W02 Writing Project: Letter of Appreciation",
+			"canvas_course_id": "ec483a58-e413-f011-998a-0022480a8a37",
+			"points_possible_decimal": 20.0,
+			"description": "<div class=\"byui writ101\">\n<ul>\n<li>\n<strong>Task:</strong> <span>Complete the writing project for this week</span>\n</li>\n<li>\n<strong>Purpose:</strong> Practice letter writing</li>\n</ul>\n<h2>Instructions</h2>\n<p>Follow the<span>&nbsp;</span><span>instructions in the <a class=\"inline_disabled\" title=\"Link\" href=\"https://books.byui.edu/writing_in_professional_contexts/w02_writing_project\" target=\"_blank\">W02 Writing Project</a>&nbsp;of your textbook&nbsp;</span>to complete your assignment.</p>\n<p>Submit your W02 Writing Project assignment here.</p>\n<hr>\n<p>This assignment is evaluated using a rubric, take a look at the <a class=\"inline_disabled\" href=\"https://docs.google.com/document/d/e/2PACX-1vRhaaEFgxsEsER149MRbUOa7diQxTDp2D8Di8LHPvZJ3nD9SphW0wK4qHH8ttDKi2Xntj6rhkHp5Dwj/pub\" target=\"_blank\">Rubric Basics</a><span> for more information. Please refer to the rubric before submitting your work.</span></p>\n</div>",
+			"due_week": "2",
+			"workflow_state": "published",
+			"canvas_assignment_id": "48fb5253-991f-f011-998a-6045bd014a8b",
+			"submission_type": "Online Upload"
+		},
+		{
+			"title": "W06 Study",
+			"canvas_course_id": "cc611f1d-e313-f011-998a-0022480a8a37",
+			"points_possible_decimal": 1.0,
+			"description": "<div class=\"sem2024\">\n<p><img src=\"https://assets.churchofjesuschrist.org/d7/2a/d72a9bb9003bd59f7ff78a469c750589f4b8eec1/new_testament_footage_screenshots.jpeg\" alt=\"Decorative Image\" width=\"640\" height=\"337\"></p>\n<p><img src=\"https://assets.ldscdn.org/db/c0/dbc0a6a182c2963ea3979dcbc45a771be86ccef5/navigation_buttons.png\" alt=\"Decorative Image\" width=\"25\" height=\"25\">&nbsp;<em>Prepare to learn by listening to a <a class=\"inline_disabled\" href=\"https://www.churchofjesuschrist.org/study/manual/hymns\" target=\"_blank\">hymn or song</a>. <img src=\"https://assets.ldscdn.org/9f/76/9f76fb4ae89e96c016abab108e22e9fed5e0a4a3/navigation_buttons.png\" alt=\"Decorative Image\" width=\"25\" height=\"25\"> Create a note in the <a class=\"inline_disabled\" href=\"https://www.churchofjesuschrist.org/notes\" target=\"_blank\">Notes section of Gospel Library</a> to record your thoughts and impressions. Begin with prayer.</em></p>\n<p>Faith in Jesus Christ must come first. In the readings for this week, Elder Andersen discusses what faith in Jesus Christ means and why it is so important in our lives. Our faith must be rooted in Jesus Christ, and Elder Andersen explains that it is through Heavenly Father and Jesus Christ that we develop this faith.</p>\n<p><img style=\"display: block; margin-left: auto; margin-right: auto;\" src=\"https://assets.churchofjesuschrist.org/77/18/77181a6cf64b11eba709eeeeac1e4cdec648d1e6/icon_reading_scriptures.png\" alt=\"Decorative Image\" width=\"100\" height=\"102\"></p>\n<h2 style=\"text-align: center;\">Study</h2>\n<h3>Chapter 9: Faith Leads, Repentance Follows</h3>\n<p><strong>Focus Question: Why do you think coming to know the Savior is more powerful in our repentance than just focusing on methods of change?</strong></p>\n<div style=\"display: block; position: relative; max-width: 640px;\">\n<div style=\"padding-top: 56.25%;\"><iframe style=\"width: 100%; height: 100%; position: absolute; top: 0px; right: 0px; left: 0px;\" src=\"https://players.brightcove.net/1241706627001/RI18xW3bF_default/index.html?videoId=6190016072001&amp;inpoint=&amp;outpoint=&amp;share=yes\" width=\"300\" height=\"150\" allowfullscreen=\"allowfullscreen\" webkitallowfullscreen=\"webkitallowfullscreen\" mozallowfullscreen=\"mozallowfullscreen\" loading=\"lazy\"></iframe></div>\n</div>\n<p><img src=\"https://assets.ldscdn.org/5c/1d/5c1d3fb6e71cd0b968ea7ac0ffd681144685be54/navigation_buttons.png\" alt=\"Decorative Image\" width=\"25\" height=\"25\"> Study chapter 9, \"Faith Leads, Repentance Follows,\" looking for scriptures, truths, principles, prophetic quotes, and specific actions that can answer this focus question.</p>\n<h3>Chapter 10: Only Through The Father and The Son</h3>\n<p><strong>Focus Question: Why do you think that “heartfelt communications” with our Heavenly Father are at the center of our repentance and forgiveness?</strong></p>\n<p><img src=\"https://assets.ldscdn.org/5c/1d/5c1d3fb6e71cd0b968ea7ac0ffd681144685be54/navigation_buttons.png\" alt=\"Decorative Image\" width=\"25\" height=\"25\"> Study chapter 10, \"Only Through The Father and The Son,\" looking for scriptures, truths, principles, prophetic quotes, and specific actions that can answer this focus question.</p>\n<p class=\"action\">Select <strong>Take the Quiz</strong>.</p>\n</div>",
+			"due_week": "6",
+			"workflow_state": "published",
+			"canvas_assignment_id": "090f5255-881c-f011-998a-6045bd0a0697",
+			"submission_type": "Online Quiz"
+		},
+		{
+			"title": "W07 Reflect",
+			"canvas_course_id": "cc611f1d-e313-f011-998a-0022480a8a37",
+			"points_possible_decimal": 1.0,
+			"description": "<div class=\"sem2024\">\n<p><img src=\"https://assets.churchofjesuschrist.org/4f/98/4f98adab0a8c35f9221dfd5c8e4affd8214a7e2b/bolivia_studying_reading_youth_adults_priesthood.png\" alt=\"Decorative Image\" width=\"640\" height=\"333\"></p>\n<p><em>“Learning to ponder requires practice and through practice, you can come to learn of the power that comes from pondering. . . . the power that comes from pondering is the power to receive revelation” (Elder Scott D. Whiting, \"<a class=\"inline_disabled\" href=\"https://www.ensign.edu/devotionals/elder-scott-d-whiting#ensign\" target=\"_blank\">The Power of Pondering</a>,\" Ensign College Devotional, Nov. 2017).&nbsp;</em></p>\n<p style=\"text-align: center;\"><img src=\"https://assets.ldscdn.org/4c/a2/4ca2aa941d855876f827785526a754cda70617d2/symbols_graphic_thinking.png\" alt=\"Decorative Image\" width=\"100\" height=\"100\"></p>\n<h2 style=\"text-align: center;\">Reflect</h2>\n<p>Using your notes from this week, <strong>choose one</strong> of the following prompts and write down your thoughts:</p>\n<ul>\n<li>\n<span class=\"TextRun Highlight SCXW71252029 BCX0\" lang=\"EN-US\" data-contrast=\"none\"><span class=\"NormalTextRun SCXW71252029 BCX0\">What are some of the dangers and pitfalls of procrastinating our repentance?</span></span><span class=\"EOP SCXW71252029 BCX0\" data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559685&quot;:1095,&quot;335559739&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span>\n</li>\n<li>\n<span class=\"TextRun Highlight SCXW60042716 BCX0\" lang=\"EN-US\" data-contrast=\"none\"><span class=\"NormalTextRun SCXW60042716 BCX0\">Explain why building our foundation on Jesus Christ </span><span class=\"NormalTextRun SCXW60042716 BCX0\">is </span><span class=\"NormalTextRun SCXW60042716 BCX0\">our best defense against the deceptions of the devil</span><span class=\"NormalTextRun SCXW60042716 BCX0\">.</span></span><span class=\"EOP SCXW60042716 BCX0\" data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559685&quot;:1095,&quot;335559739&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span>\n</li>\n<li>\n<span class=\"TextRun Highlight SCXW132428823 BCX0\" lang=\"EN-US\" data-contrast=\"none\"><span class=\"NormalTextRun SCXW132428823 BCX0\">Share </span><span class=\"NormalTextRun SCXW132428823 BCX0\">a time </span><span class=\"NormalTextRun SCXW132428823 BCX0\">when you have experienced the Lord helping you to quiet or to overcome your fears</span><span class=\"NormalTextRun SCXW132428823 BCX0\">.</span><span class=\"NormalTextRun SCXW132428823 BCX0\"> What can you do to experience His help more often?</span></span><span class=\"EOP SCXW132428823 BCX0\" data-ccp-props=\"{&quot;134233117&quot;:true,&quot;134233118&quot;:true,&quot;201341983&quot;:0,&quot;335559685&quot;:1095,&quot;335559739&quot;:0,&quot;335559740&quot;:240}\">&nbsp;</span>\n</li>\n</ul>\n<p class=\"action\">Choose a submission type and select <strong>Submit Assignment</strong>.</p>\n</div>",
+			"due_week": "7",
+			"workflow_state": "published",
+			"canvas_assignment_id": "8c0f5255-881c-f011-998a-6045bd0a0697",
+			"submission_type": "Media Recording; Online Text Entry; Online Upload; Online URL"
+		},
+		{
+			"title": "W01 Learning Activities: Introduction to Testing and the SDLC",
+			"canvas_course_id": "7b3477f9-da13-f011-998a-000d3a5a5b92",
+			"points_possible_decimal": 20.0,
+			"description": "<div class=\"byui oct\">\n<ul>\n<li><strong>Purpose:</strong> Learn about Software testing and how it fits into the Software Development Lifecycle.</li>\n<li><strong>Task:</strong>\n<ul>\n<li>Read Unit 1: Foundations of Software Testing (all sections) in <em>Introduction to Software Testing: A Practical Guide.</em><br>\n<ul>\n<li><a class=\"inline_disabled\" title=\"Link\" href=\"https://byui-cse.github.io/cse270-course-content/book/unit_1.1.html\" target=\"_blank\">1.1 Introduction to Software Testing and Its Significance</a></li>\n<li><a class=\"inline_disabled\" title=\"Link\" href=\"https://byui-cse.github.io/cse270-course-content/book/unit_1.2.html\" target=\"_blank\">1.2 Testing Terminology and Concepts</a></li>\n<li><a class=\"inline_disabled\" title=\"Link\" href=\"https://byui-cse.github.io/cse270-course-content/book/unit_1.3.html\" target=\"_blank\">1.3 Verification and Validation: Ensuring Software Excellence</a></li>\n<li><a class=\"inline_disabled\" title=\"Link\" href=\"https://byui-cse.github.io/cse270-course-content/book/unit_1.4.html\" target=\"_blank\">1.4 Software Development Life Cycle and Testing Phases</a></li>\n</ul>\n</li>\n<li>Take the quiz after you complete the reading.</li>\n</ul>\n</li>\n</ul>\n<ul>\n<li><strong>Conditions:</strong>&nbsp;You may use the course materials and your notes while taking the quiz.</li>\n</ul>\n</div>",
+			"due_week": "1",
+			"workflow_state": "published",
+			"canvas_assignment_id": "992ca2d4-cc1e-f011-998a-6045bd0a0697",
+			"submission_type": "Online Quiz"
+		},
+		{
+			"title": "W01 Assignment: Testing within Methodologies",
+			"canvas_course_id": "7b3477f9-da13-f011-998a-000d3a5a5b92",
+			"points_possible_decimal": 100.0,
+			"description": "<div class=\"byui oct\">\n<strong>Complete </strong>the <a class=\"inline_disabled\" href=\"https://byui-cse.github.io/cse270-ww-course/week01/prove_testing_within_methodologies.html\" target=\"_blank\">W01 Prove: Testing within Methodologies</a> activity.</div>",
+			"due_week": "1",
+			"workflow_state": "published",
+			"canvas_assignment_id": "d02ca2d4-cc1e-f011-998a-6045bd0a0697",
+			"submission_type": "Online Upload"
+		},
+		{
+			"title": "W07 Writing Project: Reflection",
+			"canvas_course_id": "ec483a58-e413-f011-998a-0022480a8a37",
+			"points_possible_decimal": 20.0,
+			"description": "<div class=\"byui writ101\">\n<ul>\n<li><strong>Task:</strong><span>&nbsp;</span><span>Complete the writing project for this week</span></li>\n<li><strong>Purpose:</strong><span>&nbsp;</span>Demonstrate the skills you've learned this semester</li>\n</ul>\n<h2>Instructions</h2>\n<p>Follow the<span>&nbsp;</span><span>instructions in the <a class=\"inline_disabled\" title=\"Link\" href=\"https://books.byui.edu/writing_in_professional_contexts/w07_writing_project\" target=\"_blank\">W07 Writing Project</a> of your textbook </span>to complete your assignment.</p>\n<p>Submit your W07 Writing Project assignment here.</p>\n<hr>\n<p>This assignment is evaluated using a rubric, take a look at the <a class=\"inline_disabled\" href=\"https://docs.google.com/document/d/e/2PACX-1vRhaaEFgxsEsER149MRbUOa7diQxTDp2D8Di8LHPvZJ3nD9SphW0wK4qHH8ttDKi2Xntj6rhkHp5Dwj/pub\" target=\"_blank\">Rubric Basics</a><span> for more information. Please refer to the rubric before submitting your work.</span></p>\n</div>",
+			"due_week": "7",
+			"workflow_state": "published",
+			"canvas_assignment_id": "6d954450-991f-f011-998a-6045bd0a0697",
+			"submission_type": "Online Upload"
+		},
+		{
+			"title": "W07 Study & Quiz",
+			"canvas_course_id": "ec483a58-e413-f011-998a-0022480a8a37",
+			"points_possible_decimal": 20.0,
+			"description": "<div class=\"byui writ101\">\n<ul>\n<li><strong>Task:</strong><span>&nbsp;</span>Study the chapter and complete the writing journal and this quiz</li>\n<li><strong>Purpose:</strong><span>&nbsp;</span>Assess your knowledge of the chapter</li>\n</ul>\n<h2>Conditions</h2>\n<ol>\n<li>Read the <a class=\"inline_disabled\" title=\"Link\" href=\"https://books.byui.edu/writing_in_professional_contexts/w07\" target=\"_blank\">Week 7&nbsp;chapter.</a></li>\n<li>Complete the <a class=\"inline_disabled\" title=\"Link\" href=\"https://books.byui.edu/writing_in_professional_contexts/w07_reading_journal\" target=\"_blank\">W07 Reading Journal.</a></li>\n<li>Take the quiz.</li>\n</ol>\n<ol>\n<li style=\"list-style-type: none;\">\n<ul>\n<li><span>You have only two attempts.</span></li>\n<li><span>You may use your textbook.</span></li>\n</ul>\n</li>\n</ol>\n</div>",
+			"due_week": "7",
+			"workflow_state": "published",
+			"canvas_assignment_id": "a8954450-991f-f011-998a-6045bd0a0697",
+			"submission_type": "Online Quiz"
+		},
+		{
+			"title": "W01 Study & Quiz",
+			"canvas_course_id": "ec483a58-e413-f011-998a-0022480a8a37",
+			"points_possible_decimal": 20.0,
+			"description": "<div class=\"byui writ101\">\n<ul>\n<li><strong>Task:</strong> Study the chapter and complete the reading journal and this quiz</li>\n<li><strong>Purpose:</strong> Assess you knowledge of the chapter</li>\n</ul>\n<h2>Conditions</h2>\n<ol>\n<li>Read the<span> <a class=\"inline_disabled\" title=\"Link\" href=\"https://books.byui.edu/writing_in_professional_contexts/week_01_introduction_to_writing\" target=\"_blank\">Week 1 Chapter</a></span></li>\n<li>Complete the<span> <a class=\"inline_disabled\" title=\"Link\" href=\"https://books.byui.edu/writing_in_professional_contexts/w01_reading_journal\" target=\"_blank\">W01 Reading Journal</a></span>.</li>\n<li>Take the quiz.</li>\n</ol>\n<ul>\n<li style=\"list-style-type: none;\">\n<ul style=\"list-style-type: circle;\">\n<li>You have only two attempts.</li>\n<li>You may use your notes and the textbook. You are not allowed to access other resources such as the internet or other people.&nbsp;</li>\n</ul>\n</li>\n</ul>\n</div>",
+			"due_week": "1",
+			"workflow_state": "published",
+			"canvas_assignment_id": "e7954450-991f-f011-998a-6045bd0a0697",
+			"submission_type": "Online Quiz"
+		},
+		{
+			"title": "W02 Study & Quiz",
+			"canvas_course_id": "ec483a58-e413-f011-998a-0022480a8a37",
+			"points_possible_decimal": 20.0,
+			"description": "<div class=\"byui writ101\">\n<ul>\n<li><strong>Task:</strong> Study the chapter and complete the writing journal and this quiz</li>\n<li><strong>Purpose:</strong> Assess your knowledge of the chapter</li>\n</ul>\n<h2>Conditions</h2>\n<ol>\n<li>Read the <a class=\"inline_disabled\" href=\"https://books.byui.edu/writing_in_professional_contexts/w02\" target=\"_blank\">Week 2 Chapter</a>.</li>\n<li>Complete the <a class=\"inline_disabled\" href=\"https://books.byui.edu/writing_in_professional_contexts/w02_reading_journal\" target=\"_blank\">W02 Reading Journal</a>.</li>\n<li>Take the quiz.</li>\n</ol>\n<ol>\n<li style=\"list-style-type: none;\">\n<ul>\n<li><span>You have only two attempts.</span></li>\n<li><span>You may use your textbook.</span></li>\n</ul>\n</li>\n</ol>\n</div>",
+			"due_week": "2",
+			"workflow_state": "published",
+			"canvas_assignment_id": "1c964450-991f-f011-998a-6045bd0a0697",
+			"submission_type": "Online Quiz"
+		}
+	],
+	"submissions": []
+}
