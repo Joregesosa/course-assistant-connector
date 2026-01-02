@@ -5,6 +5,7 @@ import redis
 import logging
 from typing import Any, Optional
 
+
 class StudentCache:
     """
     A class to manage caching of student course information using Azure Cache for Redis.
@@ -17,7 +18,7 @@ class StudentCache:
     def __init__(self, expiration_time: int = 1800):
         """
         Initialize the StudentCache with a Redis client and expiration time.
-        
+
         Args:
             expiration_time: The time in seconds for which the data should be cached (default 30 min).
         """
@@ -47,7 +48,7 @@ class StudentCache:
     def _build_key(self, user_id: str) -> str:
         """
         Generate a Redis key for storing student course data.
-        
+
         Args:
             user_id: The user's unique identifier.
         Returns:
@@ -58,7 +59,7 @@ class StudentCache:
     def set(self, user_id: str, data: Any) -> bool:
         """
         Set student course data in Redis with an expiration time.
-        
+
         Args:
             user_id: The user's unique identifier.
             data: The data to be stored, which will be serialized to JSON.
@@ -69,8 +70,10 @@ class StudentCache:
         try:
             start_time = time.time()
             # Using set with 'ex' parameter for atomic set-and-expire operation
-            result = self.redis_client.set(key, json.dumps(data), ex=self.expiration_time)
-            
+            result = self.redis_client.set(
+                key, json.dumps(data), ex=self.expiration_time
+            )
+
             elapsed = time.time() - start_time
             logging.debug(f"[PERFORMANCE] Redis SET for {user_id} took {elapsed:.3f}s")
             return bool(result)
@@ -81,7 +84,7 @@ class StudentCache:
     def get(self, user_id: str) -> Optional[Any]:
         """
         Get student course data from Redis.
-        
+
         Args:
             user_id: The user's unique identifier.
         Returns:
@@ -91,20 +94,22 @@ class StudentCache:
         try:
             start_time = time.time()
             data = self.redis_client.get(key)
-            
+
             elapsed = time.time() - start_time
             logging.debug(f"[PERFORMANCE] Redis GET for {user_id} took {elapsed:.3f}s")
-            
+
             if data:
                 return json.loads(data)
         except (redis.RedisError, json.JSONDecodeError) as e:
-            logging.error(f"Error getting or decoding data from Redis for user {user_id}: {e}")
+            logging.error(
+                f"Error getting or decoding data from Redis for user {user_id}: {e}"
+            )
         return None
 
     def exists(self, user_id: str) -> bool:
         """
         Check if the course data for a specific user exists in Redis.
-        
+
         Args:
             user_id: The user's unique identifier.
         Returns:
@@ -115,12 +120,15 @@ class StudentCache:
             start_time = time.time()
             # exists returns the number of keys found
             exists = self.redis_client.exists(key)
-            print(f"Redis EXISTS check for {key}: {exists}")
             result = bool(exists)
-            
+
             elapsed = time.time() - start_time
-            logging.debug(f"[PERFORMANCE] Redis EXISTS check for {user_id} took {elapsed:.3f}s")
+            logging.debug(
+                f"[PERFORMANCE] Redis EXISTS check for {user_id} took {elapsed:.3f}s"
+            )
             return result
         except redis.RedisError as e:
-            logging.error(f"Error checking key existence in Redis for user {user_id}: {e}")
+            logging.error(
+                f"Error checking key existence in Redis for user {user_id}: {e}"
+            )
             return False

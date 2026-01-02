@@ -6,8 +6,8 @@ external API integration, and Redis caching.
 """
 
 from .course_service import CourseService
-from .redis import StudentCache
-from .fetchApi import get_courses_from_api, clean_html, format_date
+from .redis_cache_service import StudentCache
+from .api_service import get_courses_from_api, clean_html, format_date
 
 __all__ = [
     "CourseService",

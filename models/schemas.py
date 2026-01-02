@@ -12,27 +12,23 @@ from pydantic import BaseModel, Field
 class CourseRequest(BaseModel):
     """
     Request model for retrieving user courses.
-    
+
     Attributes:
         user_id: The unique identifier of the user.
-        force_refresh: Optional flag to bypass cache and fetch fresh data.
     """
-    user_id: str = Field(..., description="User unique identifier", min_length=1, max_length=100)
-    force_refresh: Optional[bool] = Field(False, description="Force refresh from API, bypassing cache")
+
+    user_id: str = Field(
+        ..., description="User unique identifier", min_length=1, max_length=100
+    )
 
     class Config:
-        json_schema_extra = {
-            "example": {
-                "user_id": "user123",
-                "force_refresh": False
-            }
-        }
+        json_schema_extra = {"example": {"user_id": "user123"}}
 
 
 class Assignment(BaseModel):
     """
     Represents an assignment within a course.
-    
+
     Attributes:
         title: The name of the assignment.
         points: Maximum points possible for the assignment.
@@ -42,6 +38,7 @@ class Assignment(BaseModel):
         status: Current submission status ("Submitted" or "Pending").
         grade: The score received (only present if submitted and graded).
     """
+
     title: str = Field(..., description="Assignment title")
     points: float = Field(..., description="Maximum points possible")
     due_date: str = Field(..., description="Due date in simplified format")
@@ -59,7 +56,7 @@ class Assignment(BaseModel):
                 "type": "online_upload",
                 "instructions": "Submit your final project report",
                 "status": "Pending",
-                "grade": None
+                "grade": None,
             }
         }
 
@@ -67,19 +64,19 @@ class Assignment(BaseModel):
 class Course(BaseModel):
     """
     Represents a course with its assignments organized by week.
-    
+
     Attributes:
         name: The full name of the course.
         code: The course code/identifier.
         current_week: The current week number of the course.
         assignments_by_week: Dictionary mapping week numbers to lists of assignments.
     """
+
     name: str = Field(..., description="Course name")
     code: str = Field(..., description="Course code")
     current_week: int = Field(..., description="Current week number")
     assignments_by_week: Dict[str, List[Assignment]] = Field(
-        ..., 
-        description="Assignments organized by week number"
+        ..., description="Assignments organized by week number"
     )
 
     class Config:
@@ -96,10 +93,10 @@ class Course(BaseModel):
                             "due_date": "2026-01-10 23:59",
                             "type": "online_upload",
                             "instructions": "Complete the lab exercises",
-                            "status": "Pending"
+                            "status": "Pending",
                         }
                     ]
-                }
+                },
             }
         }
 
@@ -107,31 +104,24 @@ class Course(BaseModel):
 class CoursesResponse(BaseModel):
     """
     Response model for course data retrieval.
-    
+
     Attributes:
-        user_id: The ID of the user whose courses are being returned.
         courses: List of courses with their details.
-        source: The data source ("redis" or "api").
-        total_courses: Number of courses returned.
     """
-    user_id: str = Field(..., description="User identifier")
+
     courses: List[Course] = Field(..., description="List of user courses")
-    total_courses: int = Field(..., description="Total number of courses")
 
     class Config:
         json_schema_extra = {
             "example": {
-                "user_id": "user123",
                 "courses": [
                     {
                         "name": "Introduction to Computer Science",
                         "code": "CS101",
                         "current_week": 5,
-                        "assignments_by_week": {}
+                        "assignments_by_week": {},
                     }
-                ],
-                "source": "redis",
-                "total_courses": 1
+                ]
             }
         }
 
@@ -139,32 +129,31 @@ class CoursesResponse(BaseModel):
 class ErrorResponse(BaseModel):
     """
     Standard error response model.
-    
+
     Attributes:
         error: Error type or category.
         message: Detailed error message.
     """
+
     error: str = Field(..., description="Error type")
     message: str = Field(..., description="Detailed error message")
 
     class Config:
         json_schema_extra = {
-            "example": {
-                "error": "ValidationError",
-                "message": "Invalid user_id format"
-            }
+            "example": {"error": "ValidationError", "message": "Invalid user_id format"}
         }
 
 
 class HealthResponse(BaseModel):
     """
     Health check response model.
-    
+
     Attributes:
         status: Application status ("healthy" or "unhealthy").
         redis_connected: Whether Redis connection is active.
         message: Additional information.
     """
+
     status: str = Field(..., description="Application status")
     redis_connected: bool = Field(..., description="Redis connection status")
     message: str = Field(..., description="Status message")
@@ -174,6 +163,6 @@ class HealthResponse(BaseModel):
             "example": {
                 "status": "healthy",
                 "redis_connected": True,
-                "message": "All systems operational"
+                "message": "All systems operational",
             }
         }

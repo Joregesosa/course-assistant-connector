@@ -26,8 +26,8 @@ course-assistant-connector/
 │   ├── __init__.py
 │   └── schemas.py              # Pydantic models for API validation
 └── services/
-    ├── fetchApi.py             # External API integration
-    ├── redis.py                # Redis cache management
+    ├── api_service.py          # External API integration
+    ├── redis_cache_service.py  # Redis cache management
     └── course_service.py       # Business logic layer
 ```
 
@@ -136,19 +136,16 @@ Retrieve course data for a specific user with automatic caching.
 ```json
 {
   "user_id": "user123",
-  "force_refresh": false
 }
 ```
 
 **Parameters**:
 - `user_id` (body, required): Unique user identifier
-- `force_refresh` (body, optional): Force refresh from API, bypassing cache (default: `false`)
 
 **Response**: `200 OK`
 
 ```json
 {
-  "user_id": "user123",
   "courses": [
     {
       "name": "Introduction to Computer Science",
@@ -167,9 +164,7 @@ Retrieve course data for a specific user with automatic caching.
         ]
       }
     }
-  ],
-  "source": "redis",
-  "total_courses": 1
+  ]
 }
 ```
 
@@ -180,11 +175,6 @@ Retrieve course data for a specific user with automatic caching.
 curl -X POST http://localhost:8000/api/v1/courses \
   -H "Content-Type: application/json" \
   -d '{"user_id": "user123"}'
-
-# Force refresh from API
-curl -X POST http://localhost:8000/api/v1/courses \
-  -H "Content-Type: application/json" \
-  -d '{"user_id": "user123", "force_refresh": true}'
 ```
 
 ### 2. Health Check
@@ -230,13 +220,13 @@ Get basic API information.
 
 ### Cache Hit Flow
 ```
-Client Request → API Endpoint → Course Service → Redis Cache → Return Data (source: "redis")
+Client Request → API Endpoint → Course Service → Redis Cache → Return Data
 ```
 
 ### Cache Miss Flow
 ```
 Client Request → API Endpoint → Course Service → Redis (miss) → External API → 
-Cache Data → Return Data (source: "api")
+Cache Data → Return Data
 ```
 
 ## Error Handling
@@ -291,8 +281,8 @@ Configure log level via the `LOG_LEVEL` environment variable.
 - **config.py**: Centralized configuration management
 - **models/schemas.py**: Pydantic models for data validation
 - **services/course_service.py**: Business logic and caching orchestration
-- **services/redis.py**: Redis cache client wrapper
-- **services/fetchApi.py**: External API integration and data processing
+- **services/redis_cache_service.py**: Redis cache client wrapper
+- **services/api_service.py**: External API integration and data processing
 
 ### Type Safety
 

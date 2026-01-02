@@ -9,8 +9,8 @@ import json
 import logging
 from typing import List, Dict, Any, Tuple
 
-from services.redis import StudentCache
-from services.fetchApi import get_courses_from_api
+from services.redis_cache_service import StudentCache
+from services.api_service import get_courses_from_api
 
 
 class CourseService:
@@ -60,22 +60,26 @@ class CourseService:
             raise ValueError("user_id cannot be empty")
 
         user_id = user_id.strip()
-        logging.info(f"Retrieving courses for user: {user_id}")
 
         # Try to get data from Redis cache
         try:
+            logging.info(f"Checking cache existence for user {user_id}")
             if self.cache.exists(user_id):
                 courses = self.cache.get(user_id)
                 json_courses = (
                     json.loads(courses) if isinstance(courses, str) else courses
                 )
-                return json_courses
-            
-            logging.info(f"No cache found for user {user_id}, fetching from API")
 
+                logging.info(f"Returning cached courses for user {user_id}")
+                return json_courses
+
+            logging.info(f"No cache found for user {user_id}, fetching from API")
             courses = get_courses_from_api(user_id)
             if courses:
                 self.cache.set(user_id, json.dumps(courses))
+                logging.info(f"Cached courses for user {user_id}")
+
+            logging.info(f"Returning courses from API for user {user_id}")
             return courses
 
         except Exception as e:
