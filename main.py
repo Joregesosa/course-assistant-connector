@@ -187,7 +187,7 @@ async def get_user_courses(
 
         logger.info(f"Successfully retrieved {len(courses)} courses for user {user_id}")
 
-        return CoursesResponse(courses=courses)
+        return courses
 
     except HTTPException:
         raise

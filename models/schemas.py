@@ -6,7 +6,7 @@ ensuring type safety and data validation.
 """
 
 from typing import Dict, List, Optional
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, RootModel
 
 
 class CourseRequest(BaseModel):
@@ -101,28 +101,23 @@ class Course(BaseModel):
         }
 
 
-class CoursesResponse(BaseModel):
+class CoursesResponse(RootModel[List[Course]]):
     """
     Response model for course data retrieval.
 
-    Attributes:
-        courses: List of courses with their details.
+    This model directly represents a list of courses.
     """
-
-    courses: List[Course] = Field(..., description="List of user courses")
 
     class Config:
         json_schema_extra = {
-            "example": {
-                "courses": [
-                    {
-                        "name": "Introduction to Computer Science",
-                        "code": "CS101",
-                        "current_week": 5,
-                        "assignments_by_week": {},
-                    }
-                ]
-            }
+            "example": [
+                {
+                    "name": "Introduction to Computer Science",
+                    "code": "CS101",
+                    "current_week": 5,
+                    "assignments_by_week": {},
+                }
+            ]
         }
 
 
